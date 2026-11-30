@@ -4,3 +4,5 @@ dist/
 .astro/
 site/qa/
 demo/
+.DS_Store
+Client Provided/
