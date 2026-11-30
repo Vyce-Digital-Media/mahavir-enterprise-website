@@ -1,0 +1,41 @@
+---
+import { hero } from '../data/home';
+---
+<section id="hero" class="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
+  <div aria-hidden="true" class="hero-orb"></div>
+  <div class="container-x grid items-center gap-14 lg:grid-cols-12">
+    <div class="lg:col-span-6 relative z-10">
+      <p class="eyebrow" data-reveal>{hero.eyebrow}</p>
+      <h1 class="mt-6 text-[clamp(2.9rem,6.4vw,5.6rem)] leading-[0.98] text-ink" data-reveal>
+        A Complete House of <em class="text-green-900 not-italic font-display italic">Botanical</em> Herbs
+      </h1>
+      <p class="mt-7 max-w-lg text-[1.05rem] leading-relaxed text-muted" data-reveal>{hero.intro}</p>
+      <div class="mt-9 flex flex-wrap gap-3" data-reveal>
+        <a href="#categories" class="btn btn-primary">Explore Products <span class="arr" aria-hidden="true">→</span></a>
+        <a href="/contact" class="btn btn-ghost">Enquire Now</a>
+      </div>
+      <p class="mt-5 text-xs text-muted" data-reveal>{hero.note}</p>
+      <dl class="mt-12 grid max-w-md grid-cols-3 border-t hairline pt-6 text-sm" data-reveal>
+        <div><dt class="text-muted text-xs">Sourced at</dt><dd class="font-display text-xl mt-1">Chhota Udepur</dd></div>
+        <div class="pl-4 border-l hairline"><dt class="text-muted text-xs">Office</dt><dd class="font-display text-xl mt-1">Ahmedabad</dd></div>
+        <div class="pl-4 border-l hairline"><dt class="text-muted text-xs">Supply</dt><dd class="font-display text-xl mt-1">Across India</dd></div>
+      </dl>
+    </div>
+    <div class="lg:col-span-6 relative">
+      <div class="hero-frame" data-reveal>
+        <img src={hero.image} alt={hero.alt} width="1200" height="1500" loading="eager" fetchpriority="high" data-placeholder="stock" data-parallax class="h-full w-full object-cover scale-110" />
+      </div>
+      <div class="hero-badge" data-reveal>
+        <span class="font-display text-4xl leading-none text-green-900">GAP</span>
+        <span class="text-xs leading-snug text-muted">Good Agricultural<br />Practices initiated</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero-orb { position:absolute; right:-18vw; top:-10vw; width:60vw; height:60vw; border-radius:50%; background: radial-gradient(circle, color-mix(in srgb, var(--green-700) 14%, transparent), transparent 65%); pointer-events:none; }
+  .hero-frame { position:relative; aspect-ratio: 4/5; max-height: 78vh; margin-left:auto; border-radius: 999px 999px 28px 28px; overflow:hidden; box-shadow: 0 40px 80px -40px rgb(30 68 17 / .45); }
+  .hero-badge { position:absolute; left:-1rem; bottom:2.5rem; display:flex; align-items:center; gap:.9rem; padding:1rem 1.25rem; background: var(--ivory); border-radius: 18px; box-shadow: 0 20px 40px -20px rgb(31 42 28 / .35); }
+  @media (max-width: 1023px) { .hero-frame { max-height: none; } .hero-badge { left: .75rem; } }
+</style>
