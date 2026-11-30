@@ -14,9 +14,14 @@ const { title, description } = Astro.props;
     <link rel="icon" href="/brand/logo.png" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <script is:inline>document.documentElement.classList.add('js');</script>
+    <script is:inline>
+      document.documentElement.classList.add('js');
+      // Failsafe: if the motion script never starts, never leave content hidden.
+      setTimeout(function () { var h = document.documentElement; if (!h.classList.contains('motion-ready')) h.classList.add('motion-off'); }, 2500);
+    </script>
   </head>
   <body>
     <slot />
+    <script>import '../scripts/motion';</script>
   </body>
 </html>
