@@ -13,13 +13,29 @@ export function initMotion(): void {
     gsap.registerPlugin(ScrollTrigger);
     root.classList.add('motion-ready');
 
-    // Reveal on scroll
-    ScrollTrigger.batch('[data-reveal]', {
-      start: 'top 88%',
-      once: true,
-      onEnter: (els) =>
-        gsap.to(els, { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out', stagger: 0.08, overwrite: true }),
-    });
+    // Reveal on scroll. A sweep also shows anything already in view or above the
+    // viewport (deep links like /#faq, reloads part-way down), so the page never opens blank.
+    const revealed = new WeakSet<Element>();
+    const show = (els: Element[]) => {
+      const fresh = els.filter((el) => !revealed.has(el));
+      fresh.forEach((el) => revealed.add(el));
+      if (!fresh.length) return;
+      // Above the viewport: show instantly. In view: animate, with a short capped stagger.
+      const above = fresh.filter((el) => el.getBoundingClientRect().bottom <= 0);
+      const inView = fresh.filter((el) => !above.includes(el));
+      if (above.length) gsap.set(above, { opacity: 1, y: 0 });
+      if (inView.length)
+        gsap.to(inView, { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out', stagger: { amount: Math.min(0.5, inView.length * 0.08) }, overwrite: true });
+    };
+    const reveals = gsap.utils.toArray<HTMLElement>('[data-reveal]');
+    const sweep = () => show(reveals.filter((el) => el.getBoundingClientRect().top < window.innerHeight * 0.95));
+    ScrollTrigger.batch(reveals, { start: 'top 88%', onEnter: show, onEnterBack: show });
+    sweep();
+    requestAnimationFrame(sweep);
+    window.addEventListener('load', sweep);
+    window.addEventListener('hashchange', sweep);
+    window.addEventListener('scroll', sweep, { passive: true });
+    ScrollTrigger.addEventListener('refresh', sweep);
 
     // Slow parallax on framed images
     gsap.utils.toArray<HTMLElement>('[data-parallax]').forEach((img) => {

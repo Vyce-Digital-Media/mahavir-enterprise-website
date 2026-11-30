@@ -36,3 +36,9 @@ test('parallax and tilt hooks exist', async () => {
   assert.ok(doc.querySelector('#hero [data-parallax]'));
   assert.equal(doc.querySelectorAll('#categories [data-tilt]').length, 7);
 });
+test('hero badge does not present GAP as a certification seal', async () => {
+  const badge = (await loadHome()).querySelector('.hero-badge');
+  assert.ok(badge);
+  assert.match(badge.textContent, /initiated/i);
+  assert.ok(![...badge.querySelectorAll('*')].some(el => el.children.length === 0 && el.textContent.trim() === 'GAP'), 'standalone GAP seal');
+});

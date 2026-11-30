@@ -36,6 +36,21 @@ try {
     results.push(`${width}px ok`);
     await page.close();
   }
+  // Deep link: opening /#faq must show in-view content without scrolling
+  const dl = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  await dl.goto(url + '#faq', { waitUntil: 'networkidle' });
+  await wait(1500);
+  const dlHidden = await dl.evaluate(() => [...document.querySelectorAll('[data-reveal]')].filter((e) => {
+    const r = e.getBoundingClientRect(); return r.top < innerHeight && getComputedStyle(e).opacity === '0';
+  }).length);
+  assert.equal(dlHidden, 0, `${dlHidden} in-view elements hidden after deep link to #faq`);
+  // Scrolling back up from a deep link reveals content above
+  await dl.evaluate(() => window.scrollTo(0, 0)); await wait(1500);
+  const upHidden = await dl.evaluate(() => [...document.querySelectorAll('[data-reveal]')].filter((e) => {
+    const r = e.getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0 && getComputedStyle(e).opacity === '0';
+  }).length);
+  assert.equal(upHidden, 0, `${upHidden} elements hidden after scrolling up from deep link`);
+  results.push('deep link ok');
   // Reduced motion: nothing hidden, without scrolling
   const rm = await browser.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
   await rm.goto(url, { waitUntil: 'networkidle' });
