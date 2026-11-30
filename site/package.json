@@ -17,6 +17,7 @@
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "linkedom": "^0.18.15"
+    "linkedom": "^0.18.15",
+    "playwright": "^1.63.0"
   }
 }

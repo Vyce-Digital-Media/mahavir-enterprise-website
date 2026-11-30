@@ -31,6 +31,7 @@ import { nav, site } from '../data/home';
   .nav-link::after { content:""; position:absolute; left:0; right:0; bottom:-2px; height:1px; background: var(--green-900); transform: scaleX(0); transform-origin: right; transition: transform .4s ease; }
   .nav-link:hover::after { transform: scaleX(1); transform-origin: left; }
   [data-header].is-scrolled { background: color-mix(in srgb, var(--ivory) 82%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 1px 0 rgb(31 42 28 / .08); padding-block: .6rem; }
+  @media (min-width: 1024px) { .menu-btn { display: none !important; } }
   .menu-btn { width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgb(31 42 28 / .2); display: grid; place-content: center; gap: 6px; }
   .menu-btn span { display:block; width: 18px; height: 1.5px; background: var(--ink); transition: transform .3s; }
   .menu-btn[aria-expanded="true"] span:first-child { transform: translateY(3.75px) rotate(45deg); }

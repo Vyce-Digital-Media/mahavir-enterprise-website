@@ -10,8 +10,8 @@ import { journey } from '../data/home';
     </div>
 
     <div class="journey mt-16 md:mt-20">
-      <svg class="journey-line journey-line--h" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 30 C 120 0, 220 60, 333 30 S 550 0, 666 30 S 880 60, 1000 30" data-draw />
+      <svg class="journey-line journey-line--h" viewBox="0 0 1000 2" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 1 L1000 1" data-draw />
       </svg>
       <svg class="journey-line journey-line--v" viewBox="0 0 20 1000" preserveAspectRatio="none" aria-hidden="true">
         <path d="M10 0 L10 1000" data-draw />
@@ -33,7 +33,7 @@ import { journey } from '../data/home';
 <style>
   .journey { position: relative; }
   .journey-line path { fill: none; stroke: #BFD3A6; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
-  .journey-line--h { position:absolute; left:0; right:0; top:0; width:100%; height:60px; display:none; }
+  .journey-line--h { position:absolute; left:0; right:0; top:calc(1.2rem + 6px); width:100%; height:2px; display:none; overflow:visible; }
   .journey-line--v { position:absolute; left:6px; top:0; bottom:0; width:20px; height:100%; }
   .journey-steps { position: relative; display:grid; gap: 2.25rem; padding-left: 3rem; }
   .journey-steps li { position: relative; display:flex; flex-direction:column; }
