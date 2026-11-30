@@ -1,0 +1,32 @@
+---
+import { sustainability } from '../data/home';
+const blocks = [
+  { ...sustainability.planet, tone: 'dark' },
+  { ...sustainability.people, tone: 'light' },
+];
+---
+<section id="sustainability" class="pb-24 md:pb-32">
+  <div class="container-x">
+    <h2 class="sr-only">Sustainability &amp; People</h2>
+    <div class="grid gap-5 lg:grid-cols-2">
+      {blocks.map((b) => (
+        <article class={`sus ${b.tone === 'dark' ? 'sus--dark' : 'sus--light'}`} data-reveal>
+          <div class="sus-media"><img src={b.image} alt={b.alt} width="1200" height="900" loading="lazy" decoding="async" data-placeholder="stock" class="h-full w-full object-cover transition-transform duration-[1.4s] ease-out" /></div>
+          <div class="p-8 md:p-10">
+            <p class="eyebrow">{b.eyebrow}</p>
+            <h3 class="mt-3 font-display text-[clamp(1.8rem,3vw,2.4rem)] leading-tight">{b.title}</h3>
+            <p class="mt-4 max-w-md leading-relaxed opacity-80">{b.text}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+<style>
+  .sus { border-radius: 28px; overflow:hidden; display:flex; flex-direction:column; }
+  .sus-media { aspect-ratio: 16/9; overflow:hidden; }
+  .sus:hover img { transform: scale(1.05); }
+  .sus--dark { background: var(--green-900); color: var(--ivory); }
+  .sus--dark .eyebrow { color: #BFD3A6; }
+  .sus--light { background: var(--cream); }
+</style>
