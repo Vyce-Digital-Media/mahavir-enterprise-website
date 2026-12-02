@@ -20,10 +20,10 @@ export const site = {
 };
 
 export const nav = [
-  { label: 'Products', href: '#categories' },
-  { label: 'Why Mahavir', href: '#why' },
-  { label: 'Quality', href: '#quality' },
-  { label: 'R&D', href: '#rnd' },
+  { label: 'Products', href: '/botanical-raw-materials' },
+  { label: 'Why Mahavir', href: '/#why' },
+  { label: 'Quality', href: '/#quality' },
+  { label: 'R&D', href: '/#rnd' },
   { label: 'About', href: '/about' },
   { label: 'Contact', href: '/contact' },
 ];

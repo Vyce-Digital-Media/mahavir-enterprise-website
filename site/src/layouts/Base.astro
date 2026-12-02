@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import EnquiryPill from '../components/EnquiryPill.astro';
 interface Props { title: string; description: string }
 const { title, description } = Astro.props;
 ---
@@ -22,6 +23,7 @@ const { title, description } = Astro.props;
   </head>
   <body>
     <slot />
+    <EnquiryPill />
     <script>import '../scripts/motion';</script>
   </body>
 </html>
