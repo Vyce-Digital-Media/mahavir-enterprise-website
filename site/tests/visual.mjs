@@ -71,6 +71,36 @@ try {
   assert.ok(await m.locator('#mobile-menu').isVisible());
   await m.screenshot({ path: 'qa/menu-360.png' });
   results.push('mobile menu ok');
+  // Enquiry list -> contact chips -> demo submit
+  const ctx2 = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  const c = await ctx2.newPage();
+  await c.goto(url + 'botanical-raw-materials/', { waitUntil: 'networkidle' });
+  const adds = c.locator('[data-add]');
+  await adds.nth(0).click(); await adds.nth(1).click();
+  assert.equal(await adds.nth(0).getAttribute('aria-pressed'), 'true');
+  assert.ok(await c.locator('[data-enquiry-pill]').isVisible(), 'pill visible');
+  // search filters the grid
+  await c.fill('[data-search]', 'withania'); await wait(400);
+  assert.ok((await c.locator('[data-product]').count()) >= 2, 'search results');
+  await c.fill('[data-search]', 'zzzzqq'); await wait(400);
+  assert.ok(await c.locator('[data-empty]').isVisible(), 'empty state');
+  await c.goto(url + 'contact/', { waitUntil: 'networkidle' });
+  assert.equal(await c.locator('[data-product-chips] .p-chip').count(), 2, 'chips on contact');
+  await c.fill('#f-name', 'Test Buyer'); await c.fill('#f-email', 't@example.com'); await c.fill('#f-phone', '9999999999'); await c.fill('#f-msg', 'Need samples');
+  await c.click('form[data-contact] button[type="submit"]');
+  await c.waitForSelector('[data-form-success]:not([hidden])', { timeout: 4000 });
+  results.push('enquiry list + demo submit ok');
+  // Network failure with a key: error shown, input kept
+  await c.goto(url + 'contact/', { waitUntil: 'networkidle' });
+  await c.route('https://api.web3forms.com/**', (r) => r.abort());
+  await c.evaluate(() => { document.querySelector('input[name="access_key"]').value = 'TEST-KEY'; });
+  await c.fill('#f-name', 'Test Buyer'); await c.fill('#f-email', 't@example.com'); await c.fill('#f-phone', '9999999999'); await c.fill('#f-msg', 'Keep me');
+  await c.click('form[data-contact] button[type="submit"]');
+  await c.waitForSelector('[data-form-error]:not([hidden])', { timeout: 4000 });
+  assert.equal(await c.inputValue('#f-msg'), 'Keep me');
+  assert.ok(await c.locator('[data-form-error] a[href^="mailto:"]').isVisible());
+  results.push('send failure ok');
+  await ctx2.close();
   console.log(results.join('\n'));
 } finally {
   await browser.close(); server.kill();
