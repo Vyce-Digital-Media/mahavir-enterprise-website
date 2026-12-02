@@ -1,0 +1,17 @@
+---
+import type { Product } from '../data/products/index';
+interface Props { p: Product }
+const { p } = Astro.props;
+---
+<article class="product-card" data-product data-id={p.id}>
+  <div class="flex items-center justify-between gap-2 text-[.7rem] uppercase tracking-[.16em] text-muted">
+    <span data-f="group">{p.group}</span>
+    {p.part && <span class="pc-part" data-f="part">{p.part}</span>}
+  </div>
+  <h3 class="mt-4 font-display text-[1.65rem] leading-tight" data-f="name">{p.name}</h3>
+  {p.botanical && <p class="mt-1 text-green-900"><em data-f="botanical">{p.botanical}</em></p>}
+  {p.english && <p class="mt-1 text-sm text-muted" data-f="english">{p.english}</p>}
+  <button type="button" class="pc-add" data-add data-name={p.name} aria-pressed="false">
+    <span data-add-label>Add to enquiry</span> <span aria-hidden="true" data-add-icon>+</span>
+  </button>
+</article>

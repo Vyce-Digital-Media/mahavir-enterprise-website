@@ -12,3 +12,7 @@ export async function loadCss() {
   const inline = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)].map(m => m[1]);
   return [...parts, ...inline].join('\n');
 }
+export async function loadPage(path) {
+  const { document } = parseHTML(await readFile(new URL(`${path.replace(/^\//, '')}/index.html`, dist), 'utf8'));
+  return document;
+}

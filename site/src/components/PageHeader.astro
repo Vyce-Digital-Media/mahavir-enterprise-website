@@ -1,0 +1,26 @@
+---
+interface Props { eyebrow: string; title: string; intro: string; image?: string; alt?: string }
+const { eyebrow, title, intro, image, alt } = Astro.props;
+---
+<section class="page-header relative overflow-hidden pt-36 pb-16 md:pt-44 md:pb-20">
+  <div aria-hidden="true" class="ph-orb"></div>
+  <div class={`container-x relative grid items-end gap-10 ${image ? 'lg:grid-cols-12' : ''}`}>
+    <div class={image ? 'lg:col-span-7' : 'max-w-3xl'}>
+      <p class="eyebrow" data-reveal>{eyebrow}</p>
+      <h1 class="mt-5 text-[clamp(2.7rem,6vw,5rem)] leading-[0.98]" data-reveal>{title}</h1>
+      <p class="mt-6 max-w-xl text-[1.05rem] leading-relaxed text-muted" data-reveal>{intro}</p>
+      <slot />
+    </div>
+    {image && (
+      <div class="lg:col-span-5">
+        <div class="ph-frame" data-reveal>
+          <img src={image} alt={alt} width="1200" height="900" loading="eager" data-placeholder="stock" class="h-full w-full object-cover" />
+        </div>
+      </div>
+    )}
+  </div>
+</section>
+<style>
+  .ph-orb { position:absolute; left:-15vw; top:-20vw; width:50vw; height:50vw; border-radius:50%; background: radial-gradient(circle, color-mix(in srgb, var(--green-700) 12%, transparent), transparent 65%); pointer-events:none; }
+  .ph-frame { aspect-ratio: 4/3; border-radius: 28px 28px 28px 160px; overflow: hidden; }
+</style>

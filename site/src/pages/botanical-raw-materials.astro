@@ -1,0 +1,97 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import PageHeader from '../components/PageHeader.astro';
+import ProductCard from '../components/ProductCard.astro';
+import EnquiryBanner from '../components/EnquiryBanner.astro';
+import { products, GROUPS, groupCounts, parts } from '../data/products/index';
+
+const PAGE = 24;
+const first = products.slice(0, PAGE);
+const counts = groupCounts(products);
+const partList = parts(products);
+---
+<Base title="Botanical Raw Materials — Mahavir Enterprise" description="Indian, imported and Unani herbs, spices, herbal oils and natural minerals from Mahavir Enterprise. Search the full list and send an enquiry.">
+  <Header />
+  <main id="main">
+    <PageHeader eyebrow="Our Products" title="Botanical Raw Materials" intro="Indian, imported and Unani herbs, spices, herbal oils and natural minerals, selected by species and season. Search the list, add what you need to your enquiry, and our team will share specifications." image="/images/stock/stock-cat-1.jpg" alt="Dried roots and bark used as botanical raw materials">
+      <p class="mt-6 text-sm text-muted" data-reveal><strong class="font-display text-2xl text-ink">{products.length}</strong> materials across {GROUPS.length} groups</p>
+    </PageHeader>
+
+    <section id="catalogue" class="pb-24 md:pb-32">
+      <div class="filters js-only">
+        <div class="container-x flex flex-col gap-4 py-4 lg:flex-row lg:items-center">
+          <div class="relative lg:w-80 shrink-0">
+            <label for="q" class="sr-only">Search materials</label>
+            <input id="q" type="search" placeholder="Search by name, botanical or English name" autocomplete="off" class="search" data-search />
+          </div>
+          <div class="chips" role="group" aria-label="Filter by group">
+            <button type="button" class="chip-btn" aria-pressed="true" data-group-chip="All">All<span class="n">{products.length}</span></button>
+            {GROUPS.map((g) => <button type="button" class="chip-btn" aria-pressed="false" data-group-chip={g}>{g}<span class="n">{counts[g]}</span></button>)}
+          </div>
+          <div class="lg:ml-auto shrink-0">
+            <label for="part" class="sr-only">Filter by part used</label>
+            <select id="part" class="select" data-part>
+              <option value="All">All parts</option>
+              {partList.map((p) => <option value={p}>{p}</option>)}
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="container-x">
+        <p class="mt-8 mb-6 text-sm text-muted" aria-live="polite" data-count>Showing {first.length} of {products.length}</p>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" data-grid aria-live="polite">
+          {first.map((p, i) => (
+            <Fragment>
+              <ProductCard p={p} />
+              {(i + 1) % 6 === 0 && i + 1 < products.length && (
+                <aside class="inline-enquiry" data-inline-enquiry>
+                  <p class="font-display text-xl">Need a specific grade, specification or bulk quantity?</p>
+                  <a href="/contact" class="btn bg-ivory text-green-900 !py-2.5">Send your requirement <span class="arr" aria-hidden="true">→</span></a>
+                </aside>
+              )}
+            </Fragment>
+          ))}
+        </div>
+
+        <div class="mt-10 flex justify-center js-only">
+          <button type="button" class="btn btn-ghost" data-load-more>Load more <span aria-hidden="true">↓</span></button>
+        </div>
+
+        <div class="empty" data-empty hidden>
+          <p class="font-display text-3xl">No materials match your search.</p>
+          <p class="mt-3 text-muted">We source many herbs that aren't listed here. Tell us what you need.</p>
+          <a href="/contact" class="btn btn-primary mt-6">Send us your requirement <span class="arr" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <EnquiryBanner />
+  </main>
+  <Footer />
+
+  <template id="tpl-card"><ProductCard p={{ id: '', name: '', group: 'Indian Herbs', botanical: ' ', english: ' ', part: ' ' }} /></template>
+  <template id="tpl-banner">
+    <aside class="inline-enquiry" data-inline-enquiry>
+      <p class="font-display text-xl">Need a specific grade, specification or bulk quantity?</p>
+      <a href="/contact" class="btn bg-ivory text-green-900 !py-2.5">Send your requirement <span class="arr" aria-hidden="true">→</span></a>
+    </aside>
+  </template>
+  <script type="application/json" id="products-data" set:html={JSON.stringify(products)} />
+</Base>
+
+<style>
+  .filters { position: sticky; top: 72px; z-index: 30; background: color-mix(in srgb, var(--ivory) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid rgb(31 42 28 / .08); }
+  .chips { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .chips::-webkit-scrollbar { display: none; }
+  .search, .select { width: 100%; padding: .75rem 1.1rem; border-radius: 999px; border: 1px solid rgb(31 42 28 / .18); background: var(--ivory); font-size: .9rem; }
+  .search:focus, .select:focus { outline: 2px solid var(--green-700); outline-offset: 1px; }
+  .empty { text-align: center; padding: 4rem 1rem; }
+</style>
+
+<script>
+  import { initCatalogue } from '../scripts/catalogue';
+  initCatalogue();
+</script>

@@ -46,3 +46,20 @@ h1,h2,h3,.font-display { font-family: var(--font-display); font-weight: 500; let
 @media (prefers-reduced-motion: no-preference) {
   html.js:not(.motion-off) [data-reveal] { opacity: 0; transform: translateY(24px); }
 }
+
+/* ---------- Catalogue ---------- */
+.js-only { display: none !important; }
+html.js .js-only { display: revert !important; }
+.product-card { position: relative; display: flex; flex-direction: column; padding: 1.5rem; border-radius: 20px; background: var(--ivory); border: 1px solid rgb(31 42 28 / .09); transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, border-color .45s; }
+.product-card::before { content: ""; position: absolute; left: 1.5rem; right: 1.5rem; top: 0; height: 2px; background: var(--green-700); transform: scaleX(0); transform-origin: left; transition: transform .5s; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 26px 50px -30px rgb(30 68 17 / .4); border-color: rgb(46 101 26 / .22); }
+.product-card:hover::before { transform: scaleX(1); }
+.pc-part { padding: .2rem .55rem; border-radius: 999px; background: var(--cream); letter-spacing: .08em; text-transform: none; font-size: .72rem; }
+.pc-add { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.4rem; padding: .55rem 1rem; border-radius: 999px; font-size: .82rem; font-weight: 500; border: 1px solid rgb(31 42 28 / .18); transition: background .3s, color .3s, border-color .3s; }
+.pc-add:hover { border-color: var(--green-900); color: var(--green-900); }
+.pc-add[aria-pressed="true"] { background: var(--green-900); border-color: var(--green-900); color: var(--ivory); }
+.inline-enquiry { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.25rem 1.5rem; border-radius: 20px; background: var(--green-900); color: var(--ivory); }
+.chip-btn { white-space: nowrap; padding: .5rem 1rem; border-radius: 999px; font-size: .85rem; border: 1px solid rgb(31 42 28 / .15); background: var(--ivory); transition: background .3s, color .3s, border-color .3s; }
+.chip-btn:hover { border-color: var(--green-900); }
+.chip-btn[aria-pressed="true"] { background: var(--green-900); border-color: var(--green-900); color: var(--ivory); }
+.chip-btn .n { opacity: .6; margin-left: .25rem; font-size: .75rem; }
