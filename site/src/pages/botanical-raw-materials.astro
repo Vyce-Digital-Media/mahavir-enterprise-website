@@ -21,28 +21,30 @@ const partList = parts(products);
 
     <section id="catalogue" class="pb-24 md:pb-32">
       <div class="filters js-only">
-        <div class="container-x flex flex-col gap-4 py-4 lg:flex-row lg:items-center">
-          <div class="relative lg:w-80 shrink-0">
+        <div class="container-x flex flex-col gap-3 py-4">
+          <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+          <div class="relative sm:flex-1 lg:max-w-md">
             <label for="q" class="sr-only">Search materials</label>
             <input id="q" type="search" placeholder="Search by name, botanical or English name" autocomplete="off" class="search" data-search />
           </div>
-          <div class="chips" role="group" aria-label="Filter by group">
-            <button type="button" class="chip-btn" aria-pressed="true" data-group-chip="All">All<span class="n">{products.length}</span></button>
-            {GROUPS.map((g) => <button type="button" class="chip-btn" aria-pressed="false" data-group-chip={g}>{g}<span class="n">{counts[g]}</span></button>)}
-          </div>
-          <div class="lg:ml-auto shrink-0">
+          <div class="sm:ml-auto shrink-0">
             <label for="part" class="sr-only">Filter by part used</label>
             <select id="part" class="select" data-part>
               <option value="All">All parts</option>
               {partList.map((p) => <option value={p}>{p}</option>)}
             </select>
           </div>
+          </div>
+          <div class="chips" role="group" aria-label="Filter by group">
+            <button type="button" class="chip-btn" aria-pressed="true" data-group-chip="All">All<span class="n">{products.length}</span></button>
+            {GROUPS.map((g) => <button type="button" class="chip-btn" aria-pressed="false" data-group-chip={g}>{g}<span class="n">{counts[g]}</span></button>)}
+          </div>
         </div>
       </div>
 
       <div class="container-x">
         <p class="mt-8 mb-6 text-sm text-muted" aria-live="polite" data-count>Showing {first.length} of {products.length}</p>
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4" data-grid aria-live="polite">
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-grid aria-live="polite">
           {first.map((p, i) => (
             <Fragment>
               <ProductCard p={p} />
@@ -86,6 +88,7 @@ const partList = parts(products);
   .filters { position: sticky; top: 72px; z-index: 30; background: color-mix(in srgb, var(--ivory) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid rgb(31 42 28 / .08); }
   .chips { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
   .chips::-webkit-scrollbar { display: none; }
+  @media (min-width: 1024px) { .chips { flex-wrap: wrap; overflow: visible; } }
   .search, .select { width: 100%; padding: .75rem 1.1rem; border-radius: 999px; border: 1px solid rgb(31 42 28 / .18); background: var(--ivory); font-size: .9rem; }
   .search:focus, .select:focus { outline: 2px solid var(--green-700); outline-offset: 1px; }
   .empty { text-align: center; padding: 4rem 1rem; }

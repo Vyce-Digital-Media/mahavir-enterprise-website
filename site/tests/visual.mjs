@@ -40,6 +40,36 @@ try {
     results.push(`${width}px ok`);
     await page.close();
   }
+  // Catalogue layout: banner rows stay full, buttons align, all group chips visible
+  {
+    const cp = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    await cp.goto(url + 'botanical-raw-materials/', { waitUntil: 'networkidle' });
+    const lefts = await cp.$$eval('[data-product]', (els) => [...new Set(els.slice(0, 6).map((e) => Math.round(e.getBoundingClientRect().left)))].length);
+    assert.equal(lefts, 3, `catalogue columns at 1440 = ${lefts} (6-card batches need 3)`);
+    const btnTops = await cp.$$eval('[data-product]', (els) => els.slice(0, 3).map((e) => Math.round(e.querySelector('[data-add]').getBoundingClientRect().top)));
+    assert.equal(new Set(btnTops).size, 1, `enquiry buttons misaligned in a row: ${btnTops}`);
+    const chipsOk = await cp.$$eval('[data-group-chip]', (els) => els.every((e) => { const r = e.getBoundingClientRect(); return r.right <= innerWidth && r.left >= 0; }));
+    assert.ok(chipsOk, 'all group chips fully visible at 1440');
+    await cp.close();
+    results.push('catalogue layout ok');
+  }
+  // Every page at desktop + mobile: no overflow, nothing left hidden, screenshot
+  for (const path of ['botanical-raw-materials/', 'about/', 'contact/']) {
+    for (const width of [1440, 375]) {
+      const pg = await browser.newPage({ viewport: { width, height: 900 } });
+      await pg.goto(url + path, { waitUntil: 'networkidle' });
+      const ph = await pg.evaluate(() => document.body.scrollHeight);
+      for (let y = 0; y < ph; y += 500) { await pg.mouse.wheel(0, 500); await wait(50); }
+      await wait(1200); await pg.evaluate(() => window.scrollTo(0, 0)); await wait(300);
+      const ov = await pg.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      assert.ok(ov <= 0, `overflow ${ov}px on /${path} at ${width}`);
+      const hid = await pg.evaluate(() => [...document.querySelectorAll('[data-reveal]')].filter((e) => getComputedStyle(e).opacity === '0').length);
+      assert.equal(hid, 0, `${hid} hidden on /${path} at ${width}`);
+      await pg.screenshot({ path: `qa/${path.replace('/', '')}-${width}.png`, fullPage: true });
+      await pg.close();
+    }
+    results.push(`/${path} ok`);
+  }
   // Deep link: opening /#faq must show in-view content without scrolling
   const dl = await browser.newPage({ viewport: { width: 1440, height: 900 } });
   await dl.goto(url + '#faq', { waitUntil: 'networkidle' });

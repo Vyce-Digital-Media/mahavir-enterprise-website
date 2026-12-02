@@ -11,6 +11,7 @@ const { p } = Astro.props;
   <h3 class="mt-4 font-display text-[1.65rem] leading-tight" data-f="name">{p.name}</h3>
   {p.botanical && <p class="mt-1 text-green-900"><em data-f="botanical">{p.botanical}</em></p>}
   {p.english && <p class="mt-1 text-sm text-muted" data-f="english">{p.english}</p>}
+  <div class="pc-spacer" aria-hidden="true"></div>
   <button type="button" class="pc-add" data-add data-name={p.name} aria-pressed="false">
     <span data-add-label>Add to enquiry</span> <span aria-hidden="true" data-add-icon>+</span>
   </button>

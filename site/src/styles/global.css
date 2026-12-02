@@ -53,8 +53,9 @@ html.js .js-only { display: revert !important; }
 .product-card::before { content: ""; position: absolute; left: 1.5rem; right: 1.5rem; top: 0; height: 2px; background: var(--green-700); transform: scaleX(0); transform-origin: left; transition: transform .5s; }
 .product-card:hover { border-color: rgb(46 101 26 / .22); }
 .product-card:hover::before, .product-card.is-inview::before { transform: scaleX(1); }
+.pc-spacer { flex: 1 0 1.4rem; }
 .pc-part { padding: .2rem .55rem; border-radius: 999px; background: var(--cream); letter-spacing: .08em; text-transform: none; font-size: .72rem; }
-.pc-add { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.4rem; padding: .55rem 1rem; border-radius: 999px; font-size: .82rem; font-weight: 500; border: 1px solid rgb(31 42 28 / .18); transition: background .3s, color .3s, border-color .3s; }
+.pc-add { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1rem; border-radius: 999px; font-size: .82rem; font-weight: 500; border: 1px solid rgb(31 42 28 / .18); transition: background .3s, color .3s, border-color .3s; }
 .pc-add:hover { border-color: var(--green-900); color: var(--green-900); }
 .pc-add[aria-pressed="true"] { background: var(--green-900); border-color: var(--green-900); color: var(--ivory); }
 .inline-enquiry { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.25rem 1.5rem; border-radius: 20px; background: var(--green-900); color: var(--ivory); }
