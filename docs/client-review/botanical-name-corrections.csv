@@ -1,0 +1,122 @@
+group,common_name,original,corrected,note
+Indian Herbs,Agar,AQUIRIA AGALOCHA,Aquilaria agallocha,Spelling corrected
+Indian Herbs,Akarkara,ANACYCLUS PROTHERUM,Anacyclus pyrethrum,Spelling corrected
+Indian Herbs,Aloe,ALOEBARBADENSIS,Aloe barbadensis,Spelling corrected
+Indian Herbs,Alsi,LINUM USITATTISIMUM,Linum usitatissimum,Spelling corrected
+Indian Herbs,Amaltas,CASSIA FISTULA,Cassia fistula,English name spelling fixed (Laburnam → Laburnum)
+Indian Herbs,Amba Haldi,CURUMA AMADA,Curcuma amada,Spelling corrected
+Indian Herbs,Amla,EMBLICA OFFICINALI,Emblica officinalis,Spelling corrected
+Indian Herbs,Anantmool,HEMIDSEMUS INDICUS,Hemidesmus indicus,Spelling corrected
+Indian Herbs,Apricot,BIXA ORELLANA,Prunus armeniaca,"Mislabel: Bixa orellana is annatto, not apricot"
+Indian Herbs,Arjun,TERMINLIA ARJUNA,Terminalia arjuna,Spelling corrected
+Indian Herbs,Apamarg,ACHYRANTHUS ASPERA,Achyranthes aspera,Spelling corrected
+Indian Herbs,Ashwagandha,WITHNIA SOMNEFERA,Withania somnifera,Common name spelling fixed (Aswagandha → Ashwagandha)
+Indian Herbs,Babchi,PSORELEA CARYLIFOLIA,Psoralea corylifolia,Spelling corrected
+Indian Herbs,Bael,AEGLE MARMELOES,Aegle marmelos,Common name spelling fixed (Beal → Bael)
+Indian Herbs,Bakul,MIMOUSPUS ELENGI,Mimusops elengi,Spelling corrected
+Indian Herbs,Baheda,TERMINLIA BELLARICA,Terminalia bellirica,Spelling corrected
+Indian Herbs,Belladonna,ATROPA BELLADONA,Atropa belladonna,Spelling corrected
+Indian Herbs,Bharangi,CLERODENDRUM SERRANTUM,Clerodendrum serratum,Spelling corrected
+Indian Herbs,Brahmi,CENTELLA ASIATICA,Centella asiatica,"English name fixed: ""Thyme leaved gratiola"" is Bacopa; Centella is Indian pennywort — VERIFY which herb is supplied"
+Indian Herbs,Chadila,PARMILIA PERLATA,Parmelia perlata,Spelling corrected
+Indian Herbs,Cinchona,CINCHONA OFFICNALIS,Cinchona officinalis,Spelling corrected
+Indian Herbs,Coleus,COLEUS FROSKOHLII,Coleus forskohlii,Spelling corrected
+Indian Herbs,Dikamali,GARDANIA GUMMIFERA,Gardenia gummifera,"Columns were split wrongly on old site (""Gummy Cape"" / ""Jasmine""); part set to gum — VERIFY"
+Indian Herbs,Gorakhmundi,SPHAERANTHUS INDICUS,Sphaeranthus indicus,English name completed (Indian Globe → Indian Globe Thistle)
+Indian Herbs,Guggul,COMMPIHORA MUKUL,Commiphora mukul,Spelling corrected
+Indian Herbs,Harde,TERMINLIA CHEBULA,Terminalia chebula,Spelling corrected
+Indian Herbs,Heerabol,COMMIPHORA MYRRAH,Commiphora myrrha,Spelling corrected
+Indian Herbs,Indrajav,HOLARRHENA ANTIDYCENTRICA,Holarrhena antidysenterica,Spelling corrected
+Indian Herbs,Indrayan,CITRUS COLOCYNTHIS,Citrullus colocynthis,Spelling corrected
+Indian Herbs,Jamun,SYGIUM CUMINI,Syzygium cumini,Spelling corrected
+Indian Herbs,Jivanti,LEPTADANIA RATICULATA,Leptadenia reticulata,Spelling corrected
+Indian Herbs,Jhau,TAMARAX DIOCA,Tamarix dioica,Spelling corrected
+Indian Herbs,Kachuro,CURCUMA ZEDORIA,Curcuma zedoaria,Spelling corrected
+Indian Herbs,Kaiphal,MYRICA ESCULANTA,Myrica esculenta,Spelling corrected
+Indian Herbs,Kaladana,IPOMOA NIL,Ipomoea nil,Spelling corrected
+Indian Herbs,Kali Musli,CURCULIGO ORCHIODES,Curculigo orchioides,English spelling fixed (Black Musael → Black Musli)
+Indian Herbs,Kalmegh,ANDOGRAPHICS PANICULATA,Andrographis paniculata,English spelling fixed (Andographics → Andrographis)
+Indian Herbs,Kalonji,NIGELLA SATIVA,Nigella sativa,"English name fixed (""Small fennel"" → Nigella)"
+Indian Herbs,Kamarkas,SALVIA PLEBIA,Salvia plebeia,Spelling corrected
+Indian Herbs,Karanj,PONOGAMIA GLABRA,Pongamia glabra,Spelling corrected
+Indian Herbs,Karela,MOMORDICA CHARINTA,Momordica charantia,Spelling corrected
+Indian Herbs,Kasondi,CASSIA OCCIDANTALIS,Cassia occidentalis,Spelling corrected
+Indian Herbs,Kantkari,SONANUM XANTHOCARPUM,Solanum xanthocarpum,Spelling corrected
+Indian Herbs,Khus Vado,VETIVERA ZEZAIOIDES,Vetiveria zizanioides,Spelling corrected
+Indian Herbs,Kokum,GARCINIA CAMBOGIA,Garcinia indica,Mislabel: Kokum is Garcinia indica (G. cambogia is Malabar tamarind) — VERIFY
+Indian Herbs,Kupilu,STRYCHNOS NUXVOMICA,Strychnos nux-vomica,Spelling corrected
+Indian Herbs,Kurchi,HOLARRHENA ANTYDYSENTRICA,Holarrhena antidysenterica,"English column on old site was garbled (""ESTER-""), removed"
+Indian Herbs,Kutki,PICRORHIZA KURROA,Picrorhiza kurroa,English spelling fixed (Helibore → Hellebore)
+Indian Herbs,Lemon Grass,CYMBOPOGON NARDUS,Cymbopogon citratus,Lemon grass is C. citratus (C. nardus is citronella) — VERIFY which is supplied
+Indian Herbs,Lasoda (Sapistan),CORDIA DICHOTAMA,Cordia dichotoma,Spelling corrected
+Indian Herbs,Lodhra,SYMPLOCUS RACEMOSA,Symplocos racemosa,Spelling corrected
+Indian Herbs,Mindhal,CATUNAREGUIM SPINOSA,Catunaregam spinosa,Spelling corrected
+Indian Herbs,Malkangni,CELASTRUS PANICULATA,Celastrus paniculatus,Spelling corrected
+Indian Herbs,Meda,POLYGONATUM CIRRIHIFOLIUM,Polygonatum cirrhifolium,Spelling corrected
+Indian Herbs,Nagkeshar,MESSUA FERRA,Mesua ferrea,Spelling corrected
+Indian Herbs,Neem,AZADIRCHITA INDICA,Azadirachta indica,Spelling corrected
+Indian Herbs,Nir Brahmi,BACOPA MONERRI,Bacopa monnieri,Spelling corrected
+Indian Herbs,Nisoth,OPERECULUM TERPETHUM,Operculina turpethum,Spelling corrected
+Indian Herbs,Padmakasth,RHEUM AUSTRALE,Rheum australe,VERIFY: Padmakashtha is usually Prunus cerasoides
+Indian Herbs,Pasanbhed,BERGINIA LIGULATA,Bergenia ligulata,Spelling corrected
+Indian Herbs,Palash,BUTEA FRONDOSA/MONOSPERMA,Butea monosperma,Spelling corrected
+Indian Herbs,Punarnava,BOEHRAAVIA DIFFUSA,Boerhavia diffusa,Spelling corrected
+Indian Herbs,Reetha,SAPINDU TRIFOLIUS,Sapindus trifoliatus,Spelling corrected
+Indian Herbs,Sarson,BRASICCA SPP.,Brassica spp.,Spelling corrected
+Indian Herbs,Shatavari,ASPARGUS RACEMOSA,Asparagus racemosus,Spelling corrected
+Indian Herbs,Senna,CASSIA AUGUSTIFOLIA,Cassia angustifolia,Spelling corrected
+Indian Herbs,Shankhpushpi,CONVULUS PLURICAULIS,Convolvulus pluricaulis,Spelling corrected
+Indian Herbs,Shikakai,ACACIA CONCENNA,Acacia concinna,Spelling corrected
+Indian Herbs,Sirish,ALBIZZIA LEBBECK,Albizia lebbeck,Spelling corrected
+Indian Herbs,Shilajit,HUMUS REMANANT(ASHPHALTUM),,Mineral pitch — botanical column removed
+Indian Herbs,Shivlingi,BRYONOPSYIS LACINIOSA,Bryonopsis laciniosa,Spelling corrected
+Indian Herbs,Tagar,VALERIAN WALLICHII,Valeriana wallichii,Spelling corrected
+Indian Herbs,Talish Patra,TAXUS BACCATA,Taxus baccata,"VERIFY: old site pairs Taxus baccata (yew) with ""Indian silver fir"" (Abies) — confirm which is supplied"
+Indian Herbs,Unnab (Kola),ZIZYPHUS SATIVA,Ziziphus sativa,Spelling corrected
+Indian Herbs,Vavding,EMBLICA RIBES,Embelia ribes,Spelling corrected
+Imported Herbs,Suranjan,COLCHIUM LUTEUM,Colchicum luteum,Spelling corrected
+Imported Herbs,Vanshlochan,BAMBUSA BAMBAS,Bambusa bambos,Spelling corrected
+Imported Herbs,Salab Misri,ORCHIS LAXITLORA,Orchis laxiflora,Spelling corrected
+Imported Herbs,Shaqaqul Misri,PASTINACA SECAUL,Pastinaca secacul,Spelling corrected
+Imported Herbs,Kababchini,PIPER CUBECA,Piper cubeba,Spelling corrected
+Imported Herbs,Mazu,QUERCUS INBECTONA,Quercus infectoria,Spelling corrected
+Imported Herbs,Unnab (Imported),ZIZAPHUS SATIVA,Ziziphus sativa,Spelling corrected
+Imported Herbs,Aqarqarha,ANACYCLUS PYROTHEUM,Anacyclus pyrethrum,Spelling corrected
+Imported Herbs,Bahman Safed & Surkh,CONTAUREA BHEEN,Centaurea behen,Spelling corrected
+Imported Herbs,Usara Revand,RHEUM EODIA,Rheum emodi,Spelling corrected
+Imported Herbs,Ustukhuddus,LAVANDUTA STEOCHAS,Lavandula stoechas,Spelling corrected
+Imported Herbs,Habb-ul-Ghar,PAURUS NOBLIS,Laurus nobilis,Spelling corrected
+Imported Herbs,Ood-e-Salib,PAEONEA OFFICINALIS,Paeonia officinalis,Spelling corrected
+Imported Herbs,Balsan (Roghan Oil),COMMIPHORA OPOBALSAMINI,Commiphora opobalsamum,Spelling corrected
+Imported Herbs,Dam-ul-Akhwain,DRAECONA CINNABARI,Dracaena cinnabari,Spelling corrected
+Imported Herbs,Anisoon,PIMPINALLA ANISUM,Pimpinella anisum,Spelling corrected
+Unani Herbs,Atees,ACONITUM HETEROPHYLUM,Aconitum heterophyllum,Spelling corrected
+Unani Herbs,Aamla,EMBLICA OFFICNALIS,Emblica officinalis,Spelling corrected
+Unani Herbs,Asgand,WITHANIA SOMNEFERA,Withania somnifera,Spelling corrected
+Unani Herbs,Belgiri,AEGLE MARMELOES,Aegle marmelos,Spelling corrected
+Unani Herbs,Baobarang,EMBLICA RIBES,Embelia ribes,Spelling corrected
+Unani Herbs,Balela,TERMINLIA BELLARICA,Terminalia bellirica,Spelling corrected
+Unani Herbs,Babchi (Unani),PSORALEA CARYLIFOLIA,Psoralea corylifolia,Spelling corrected
+Unani Herbs,Darchini,CINNAMOMUM ZEYLINCUM,Cinnamomum zeylanicum,Spelling corrected
+Unani Herbs,Gilo,TIOSPORA CORDIFOLIA,Tinospora cordifolia,Spelling corrected
+Unani Herbs,Heel Khurd,ELATTERIA CARDAMOMUM,Elettaria cardamomum,Spelling corrected
+Unani Herbs,Halela Zard,TERMINLIA CHEBULA,Terminalia chebula,Spelling corrected
+Unani Herbs,Jauzbuwa,MYRISTICA FRAGRANCE,Myristica fragrans,Spelling corrected
+Unani Herbs,Katan,LINUM USIUSITATISSIMUM,Linum usitatissimum,Spelling corrected
+Unani Herbs,Kababchini (Unani),PIPER CUBECA,Piper cubeba,Spelling corrected
+Unani Herbs,Kulthi,VIGNA UNQUICULATA,Vigna unguiculata,Spelling corrected
+Unani Herbs,Muqil,COMMIPHORA WIGHTI,Commiphora wightii,Spelling corrected
+Unani Herbs,Pambadana,GOSSIPIUM HEREBECUM,Gossypium herbaceum,Spelling corrected
+Unani Herbs,Qinnab,CANNABIS SATIVA,Cannabis sativa,LEGAL CHECK: cannabis leaf listing — confirm the client can list this publicly
+Unani Herbs,Sana,CASSIA AUGUSTIFOLIA,Cassia angustifolia,Spelling corrected
+Unani Herbs,Sazaj,CINAMMOMUM TAMALA,Cinnamomum tamala,Spelling corrected
+Unani Herbs,Sheetraj,PLUMBAGO ZEYLINICA,Plumbago zeylanica,Spelling corrected
+Unani Herbs,Tagar (Unani),VALERIANA WALLICHI,Valeriana wallichii,Spelling corrected
+Unani Herbs,Zanjabeel,ZINGIBER OFFICINALI,Zingiber officinale,Spelling corrected
+Spices,Cardamom (Small),ELETTARIA CARDAMOM MATON,Elettaria cardamomum,Spelling corrected
+Spices,Coriander,CORIANDRUM SATIVAM,Coriandrum sativum,Spelling corrected
+Spices,Cumin,CUMINUM SATIVAM,Cuminum cyminum,Spelling corrected
+Spices,Cinnamon,CINNAMOUM VERUM,Cinnamomum verum,Spelling corrected
+Spices,Cassia,CINNAMOUM AROMATICUM,Cinnamomum aromaticum,Spelling corrected
+Spices,Tejpat,CINNAMOMUM,Cinnamomum tamala,Spelling corrected
+Spices,Tamarind,TANARINDUS INDICA,Tamarindus indica,Spelling corrected
