@@ -47,8 +47,7 @@ h1,h2,h3,.font-display { font-family: var(--font-display); font-weight: 500; let
 }
 
 /* ---------- Catalogue ---------- */
-.js-only { display: none !important; }
-html.js .js-only { display: revert !important; }
+html:not(.js) .js-only { display: none !important; }
 .product-card { position: relative; display: flex; flex-direction: column; padding: 1.5rem; border-radius: 20px; background: var(--ivory); border: 1px solid rgb(31 42 28 / .09); transition: translate .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, border-color .45s; }
 .product-card::before { content: ""; position: absolute; left: 1.5rem; right: 1.5rem; top: 0; height: 2px; background: var(--green-700); transform: scaleX(0); transform-origin: left; transition: transform .5s; }
 .product-card:hover { border-color: rgb(46 101 26 / .22); }
@@ -87,7 +86,7 @@ html.js .js-only { display: revert !important; }
 @media (hover: hover) {
   [data-lift]:hover { translate: 0 -6px !important; box-shadow: 0 30px 60px -32px rgb(30 68 17 / .45); }
 }
-[data-lift].is-inview { box-shadow: 0 24px 50px -32px rgb(30 68 17 / .4); }
+[data-lift].is-inview { translate: 0 -6px !important; box-shadow: 0 24px 50px -32px rgb(30 68 17 / .4); border-color: rgb(46 101 26 / .3); }
 
 /* Buttons fill from the left */
 .btn { background-image: linear-gradient(var(--btn-fill, #1E4411), var(--btn-fill, #1E4411)); background-repeat: no-repeat; background-size: 0% 100%; background-position: left; transition: background-size .45s cubic-bezier(.2,.7,.2,1), color .3s, border-color .3s, transform .3s; }

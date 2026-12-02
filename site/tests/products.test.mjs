@@ -53,3 +53,10 @@ test('parts() returns normalised part values', async () => {
   assert.ok(ps.includes('Root') && ps.includes('Seed') && ps.includes('Fruit'));
   assert.ok(ps.every(p => p === p[0].toUpperCase() + p.slice(1)));
 });
+test('uncertain identifications are flagged VERIFY for the client', async () => {
+  const csv = await readFile(new URL('../../docs/client-review/botanical-name-corrections.csv', import.meta.url), 'utf8');
+  for (const name of ['Kulthi', 'Kamarkas']) {
+    const row = csv.split('\n').find((r) => r.split(',')[1] === name);
+    assert.ok(row && /VERIFY/.test(row), `${name} flagged`);
+  }
+});

@@ -50,6 +50,8 @@ try {
     assert.equal(new Set(btnTops).size, 1, `enquiry buttons misaligned in a row: ${btnTops}`);
     const chipsOk = await cp.$$eval('[data-group-chip]', (els) => els.every((e) => { const r = e.getBoundingClientRect(); return r.right <= innerWidth && r.left >= 0; }));
     assert.ok(chipsOk, 'all group chips fully visible at 1440');
+    const lm = await cp.$eval('[data-load-more]', (b) => { const r = b.getBoundingClientRect(); return Math.abs(r.left + r.width / 2 - innerWidth / 2); });
+    assert.ok(lm < 30, `load more off-centre by ${lm}px`);
     await cp.close();
     results.push('catalogue layout ok');
   }
@@ -109,6 +111,8 @@ try {
   await tp.goto(url, { waitUntil: 'networkidle' });
   await tp.locator('#quality .pillar').first().scrollIntoViewIfNeeded(); await wait(800);
   assert.ok((await tp.locator('[data-lift].is-inview').count()) > 0, 'touch in-view state');
+  const lifted = await tp.$eval('[data-lift].is-inview', (e) => getComputedStyle(e).translate);
+  assert.notEqual(lifted, 'none', 'touch in-view cards lift');
   await tctx.close();
   results.push('touch in-view ok');
   // JS disabled: nothing hidden

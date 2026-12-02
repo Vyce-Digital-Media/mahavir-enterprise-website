@@ -44,7 +44,7 @@ const partList = parts(products);
 
       <div class="container-x">
         <p class="mt-8 mb-6 text-sm text-muted" aria-live="polite" data-count>Showing {first.length} of {products.length}</p>
-        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-grid aria-live="polite">
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-grid>
           {first.map((p, i) => (
             <Fragment>
               <ProductCard p={p} />

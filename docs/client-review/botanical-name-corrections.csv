@@ -37,7 +37,7 @@ Indian Herbs,Kaladana,IPOMOA NIL,Ipomoea nil,Spelling corrected
 Indian Herbs,Kali Musli,CURCULIGO ORCHIODES,Curculigo orchioides,English spelling fixed (Black Musael → Black Musli)
 Indian Herbs,Kalmegh,ANDOGRAPHICS PANICULATA,Andrographis paniculata,English spelling fixed (Andographics → Andrographis)
 Indian Herbs,Kalonji,NIGELLA SATIVA,Nigella sativa,"English name fixed (""Small fennel"" → Nigella)"
-Indian Herbs,Kamarkas,SALVIA PLEBIA,Salvia plebeia,Spelling corrected
+Indian Herbs,Kamarkas,SALVIA PLEBIA,Salvia plebeia,VERIFY: Kamarkas is often Butea monosperma gum; sources differ
 Indian Herbs,Karanj,PONOGAMIA GLABRA,Pongamia glabra,Spelling corrected
 Indian Herbs,Karela,MOMORDICA CHARINTA,Momordica charantia,Spelling corrected
 Indian Herbs,Kasondi,CASSIA OCCIDANTALIS,Cassia occidentalis,Spelling corrected
@@ -104,7 +104,7 @@ Unani Herbs,Halela Zard,TERMINLIA CHEBULA,Terminalia chebula,Spelling corrected
 Unani Herbs,Jauzbuwa,MYRISTICA FRAGRANCE,Myristica fragrans,Spelling corrected
 Unani Herbs,Katan,LINUM USIUSITATISSIMUM,Linum usitatissimum,Spelling corrected
 Unani Herbs,Kababchini (Unani),PIPER CUBECA,Piper cubeba,Spelling corrected
-Unani Herbs,Kulthi,VIGNA UNQUICULATA,Vigna unguiculata,Spelling corrected
+Unani Herbs,Kulthi,VIGNA UNQUICULATA,Vigna unguiculata,VERIFY: Kulthi is usually horse gram (Macrotyloma uniflorum); Vigna unguiculata is cowpea
 Unani Herbs,Muqil,COMMIPHORA WIGHTI,Commiphora wightii,Spelling corrected
 Unani Herbs,Pambadana,GOSSIPIUM HEREBECUM,Gossypium herbaceum,Spelling corrected
 Unani Herbs,Qinnab,CANNABIS SATIVA,Cannabis sativa,LEGAL CHECK: cannabis leaf listing — confirm the client can list this publicly

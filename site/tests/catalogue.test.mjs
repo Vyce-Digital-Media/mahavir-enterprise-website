@@ -79,3 +79,8 @@ test('page: full data embedded for the client script', async () => {
   const json = (await page()).querySelector('script#products-data')?.textContent;
   assert.ok(JSON.parse(json).length >= 280);
 });
+test('page: the card grid is not a live region (only the count announces)', async () => {
+  const doc = await page();
+  assert.equal(doc.querySelector('[data-grid]').hasAttribute('aria-live'), false);
+  assert.equal(doc.querySelector('[data-count]').getAttribute('aria-live'), 'polite');
+});
