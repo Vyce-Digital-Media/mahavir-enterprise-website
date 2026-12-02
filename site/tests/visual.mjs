@@ -25,6 +25,10 @@ try {
     assert.ok(overflow <= 0, `horizontal overflow of ${overflow}px at ${width}`);
     const hidden = await page.evaluate(() => [...document.querySelectorAll('[data-reveal]')].filter((e) => getComputedStyle(e).opacity === '0').length);
     assert.equal(hidden, 0, `${hidden} reveal elements still hidden at ${width}`);
+    const clipped = await page.evaluate(() => [...document.querySelectorAll('[data-wipe]')].filter((e) => /inset\(100%/.test(getComputedStyle(e).clipPath)).length);
+    assert.equal(clipped, 0, `${clipped} images still wiped out at ${width}`);
+    const wordsDown = await page.evaluate(() => [...document.querySelectorAll('[data-split] .wi')].filter((e) => getComputedStyle(e).transform !== 'none' && new DOMMatrix(getComputedStyle(e).transform).m42 > 1).length);
+    assert.equal(wordsDown, 0, `${wordsDown} heading words still hidden at ${width}`);
     const menuVisible = await page.locator('[data-menu-btn]').isVisible();
     assert.equal(menuVisible, width < 1024, `menu button visible=${menuVisible} at ${width}`);
     if (width >= 1024) {
@@ -56,7 +60,27 @@ try {
   await rm.goto(url, { waitUntil: 'networkidle' });
   const rmHidden = await rm.evaluate(() => [...document.querySelectorAll('[data-reveal]')].filter((e) => getComputedStyle(e).opacity === '0').length);
   assert.equal(rmHidden, 0, 'reduced-motion hides content');
+  const rmClipped = await rm.evaluate(() => [...document.querySelectorAll('[data-wipe]')].filter((e) => getComputedStyle(e).clipPath !== 'none').length);
+  assert.equal(rmClipped, 0, 'reduced-motion clips images');
   results.push('reduced-motion ok');
+  // Hover lift on desktop
+  const hv = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  await hv.goto(url, { waitUntil: 'networkidle' });
+  const card = hv.locator('#quality .pillar').first();
+  await card.scrollIntoViewIfNeeded(); await wait(1200);
+  const before = await card.evaluate((e) => getComputedStyle(e).translate);
+  await card.hover(); await wait(700);
+  const after = await card.evaluate((e) => getComputedStyle(e).translate);
+  assert.notEqual(before, after, 'card lifts on hover');
+  results.push('hover lift ok');
+  // Touch: cards get their in-view state while scrolling
+  const tctx = await browser.newContext({ viewport: { width: 375, height: 800 }, hasTouch: true, isMobile: true });
+  const tp = await tctx.newPage();
+  await tp.goto(url, { waitUntil: 'networkidle' });
+  await tp.locator('#quality .pillar').first().scrollIntoViewIfNeeded(); await wait(800);
+  assert.ok((await tp.locator('[data-lift].is-inview').count()) > 0, 'touch in-view state');
+  await tctx.close();
+  results.push('touch in-view ok');
   // JS disabled: nothing hidden
   const ctx = await browser.newContext({ javaScriptEnabled: false });
   const nj = await ctx.newPage(); await nj.goto(url);

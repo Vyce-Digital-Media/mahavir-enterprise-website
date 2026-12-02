@@ -6,16 +6,16 @@ import { categories } from '../data/home';
     <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
       <div>
         <p class="eyebrow" data-reveal>Our Products</p>
-        <h2 class="mt-4 max-w-xl text-[clamp(2.2rem,4.4vw,3.6rem)] leading-[1.02]" data-reveal>Botanical &amp; standardised herbs for every requirement</h2>
+        <h2 data-split class="mt-4 max-w-xl text-[clamp(2.2rem,4.4vw,3.6rem)] leading-[1.02]" data-reveal>Botanical &amp; standardised herbs for every requirement</h2>
       </div>
       <p class="max-w-sm text-muted leading-relaxed" data-reveal>Sourced and selected with attention to species, quality and handling, from raw herbs to research-backed extracts.</p>
     </div>
 
     <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {categories.map((c, i) => (
-        <a href={c.href} class="category-card group" data-tilt data-reveal>
+        <a href={c.href} class="category-card group" data-lift data-tilt data-reveal>
           <div class="cc-media">
-            <img src={c.image} alt={c.alt} width="900" height="1100" loading="lazy" decoding="async" data-placeholder="stock" class="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.07]" />
+            <img src={c.image} alt={c.alt} width="900" height="1100" loading="lazy" decoding="async" data-placeholder="stock" data-wipe class="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.07]" />
             <span class="cc-num">{String(i + 1).padStart(2, '0')}</span>
           </div>
           <div class="p-5">
@@ -36,7 +36,7 @@ import { categories } from '../data/home';
 </section>
 
 <style>
-  .category-card { display:flex; flex-direction:column; background: var(--ivory); border-radius: 22px; overflow:hidden; border:1px solid rgb(31 42 28 / .08); transition: box-shadow .5s, border-color .5s; transform-style: preserve-3d; will-change: transform; }
+  .category-card { display:flex; flex-direction:column; background: var(--ivory); border-radius: 22px; overflow:hidden; border:1px solid rgb(31 42 28 / .08); transition: translate .45s cubic-bezier(.2,.7,.2,1), box-shadow .5s, border-color .5s; transform-style: preserve-3d; will-change: transform; }
   .category-card:hover { box-shadow: 0 30px 60px -30px rgb(30 68 17 / .35); border-color: rgb(46 101 26 / .25); }
   .cc-media { position:relative; aspect-ratio: 4/3; overflow:hidden; }
   .cc-num { position:absolute; top:.9rem; left:.9rem; font-size:.72rem; letter-spacing:.15em; background: rgb(250 247 240 / .85); backdrop-filter: blur(6px); padding:.3rem .6rem; border-radius:999px; }

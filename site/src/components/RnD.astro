@@ -1,32 +1,29 @@
 ---
 import { rnd, industries } from '../data/home';
+import Marquee from './Marquee.astro';
 ---
 <section id="rnd" class="py-24 md:py-32 bg-cream/60 border-y hairline">
   <div class="container-x grid gap-14 lg:grid-cols-12 lg:items-center">
     <div class="lg:col-span-6 order-2 lg:order-1">
       <p class="eyebrow" data-reveal>{rnd.eyebrow}</p>
-      <h2 class="mt-4 text-[clamp(2.2rem,4.4vw,3.6rem)] leading-[1.02]" data-reveal>From ingredient <em class="italic text-green-900">to formulation</em></h2>
+      <h2 data-split class="mt-4 text-[clamp(2.2rem,4.4vw,3.6rem)] leading-[1.02]" data-reveal>From ingredient <em class="italic text-green-900">to formulation</em></h2>
       <p class="mt-6 max-w-lg text-muted leading-relaxed" data-reveal>{rnd.text}</p>
       <ul class="mt-8 grid grid-cols-2 gap-x-6 gap-y-3 max-w-md" data-reveal>
         {rnd.points.map((p) => <li class="flex items-center gap-3 text-sm"><span class="h-1.5 w-1.5 rounded-full bg-green-700" aria-hidden="true"></span>{p}</li>)}
       </ul>
       <div class="mt-10 border-t hairline pt-6" data-reveal>
         <p class="text-xs uppercase tracking-[.2em] text-muted">Industries we serve</p>
-        <ul class="mt-4 flex flex-wrap gap-2">
-          {industries.map((i) => <li class="chip">{i}</li>)}
-        </ul>
+        <div class="mt-4"><Marquee items={industries} label="Industries we serve" /></div>
       </div>
       <a href="/rnd-technical-support" class="btn btn-ghost mt-10" data-reveal>Discuss a formulation <span class="arr" aria-hidden="true">→</span></a>
     </div>
     <div class="lg:col-span-6 order-1 lg:order-2">
       <div class="rnd-frame" data-reveal>
-        <img src={rnd.image} alt={rnd.alt} width="1200" height="1000" loading="lazy" decoding="async" data-placeholder="stock" data-parallax class="h-full w-full object-cover scale-110" />
+        <img src={rnd.image} alt={rnd.alt} width="1200" height="1000" loading="lazy" decoding="async" data-placeholder="stock" data-wipe data-parallax class="h-full w-full object-cover scale-110" />
       </div>
     </div>
   </div>
 </section>
 <style>
   .rnd-frame { aspect-ratio: 6/5; border-radius: 28px 28px 28px 180px; overflow:hidden; }
-  .chip { font-size:.85rem; padding:.5rem 1rem; border-radius:999px; border:1px solid rgb(31 42 28 / .15); background: var(--ivory); transition: background .3s, color .3s, border-color .3s; }
-  .chip:hover { background: var(--green-900); color: var(--ivory); border-color: var(--green-900); }
 </style>

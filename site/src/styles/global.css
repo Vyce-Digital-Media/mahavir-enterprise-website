@@ -35,11 +35,10 @@ h1,h2,h3,.font-display { font-family: var(--font-display); font-weight: 500; let
 .eyebrow { font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--green-700); font-weight: 500; }
 .hairline { border-color: color-mix(in srgb, var(--ink) 12%, transparent); }
 
-.btn { display:inline-flex; align-items:center; gap:.6rem; padding:.9rem 1.5rem; border-radius:999px; font-size:.9rem; font-weight:500; transition: background .3s, color .3s, transform .3s; }
+.btn { display:inline-flex; align-items:center; gap:.6rem; padding:.9rem 1.5rem; border-radius:999px; font-size:.9rem; font-weight:500; }
 .btn-primary { background: var(--green-900); color: var(--ivory); }
-.btn-primary:hover { background: #24520f; transform: translateY(-1px); }
+.btn-primary:hover { transform: translateY(-1px); }
 .btn-ghost { border:1px solid color-mix(in srgb, var(--ink) 25%, transparent); color: var(--ink); }
-.btn-ghost:hover { border-color: var(--green-900); color: var(--green-900); }
 .btn .arr { transition: transform .3s; } .btn:hover .arr { transform: translateX(3px); }
 
 /* Reveal: hidden only when JS is running and motion is allowed */
@@ -50,10 +49,10 @@ h1,h2,h3,.font-display { font-family: var(--font-display); font-weight: 500; let
 /* ---------- Catalogue ---------- */
 .js-only { display: none !important; }
 html.js .js-only { display: revert !important; }
-.product-card { position: relative; display: flex; flex-direction: column; padding: 1.5rem; border-radius: 20px; background: var(--ivory); border: 1px solid rgb(31 42 28 / .09); transition: transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, border-color .45s; }
+.product-card { position: relative; display: flex; flex-direction: column; padding: 1.5rem; border-radius: 20px; background: var(--ivory); border: 1px solid rgb(31 42 28 / .09); transition: translate .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, border-color .45s; }
 .product-card::before { content: ""; position: absolute; left: 1.5rem; right: 1.5rem; top: 0; height: 2px; background: var(--green-700); transform: scaleX(0); transform-origin: left; transition: transform .5s; }
-.product-card:hover { transform: translateY(-4px); box-shadow: 0 26px 50px -30px rgb(30 68 17 / .4); border-color: rgb(46 101 26 / .22); }
-.product-card:hover::before { transform: scaleX(1); }
+.product-card:hover { border-color: rgb(46 101 26 / .22); }
+.product-card:hover::before, .product-card.is-inview::before { transform: scaleX(1); }
 .pc-part { padding: .2rem .55rem; border-radius: 999px; background: var(--cream); letter-spacing: .08em; text-transform: none; font-size: .72rem; }
 .pc-add { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.4rem; padding: .55rem 1rem; border-radius: 999px; font-size: .82rem; font-weight: 500; border: 1px solid rgb(31 42 28 / .18); transition: background .3s, color .3s, border-color .3s; }
 .pc-add:hover { border-color: var(--green-900); color: var(--green-900); }
@@ -63,3 +62,44 @@ html.js .js-only { display: revert !important; }
 .chip-btn:hover { border-color: var(--green-900); }
 .chip-btn[aria-pressed="true"] { background: var(--green-900); border-color: var(--green-900); color: var(--ivory); }
 .chip-btn .n { opacity: .6; margin-left: .25rem; font-size: .75rem; }
+
+/* ---------- Motion upgrade (batch 2) ---------- */
+.chip { white-space: nowrap; font-size: .85rem; padding: .5rem 1rem; border-radius: 999px; border: 1px solid rgb(31 42 28 / .15); background: var(--ivory); transition: background .3s, color .3s, border-color .3s; }
+.chip:hover { background: var(--green-900); color: var(--ivory); border-color: var(--green-900); }
+
+/* Marquee: static wrapped list by default; scrolls only when motion is allowed */
+.marquee { overflow: hidden; max-width: 100%; contain: inline-size; }
+.marquee-track { display: flex; width: max-content; }
+.marquee-list { display: flex; flex-wrap: wrap; gap: .5rem; padding-right: .5rem; }
+.marquee-list[aria-hidden="true"] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .marquee { -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+  .marquee-list { flex-wrap: nowrap; }
+  .marquee-list[aria-hidden="true"] { display: flex; }
+  .marquee-track { animation: marquee 40s linear infinite; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+}
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* Lift: cards rise with a green accent on hover (pointer) or when scrolled into view (touch) */
+[data-lift] { transition: translate .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, border-color .45s; }
+@media (hover: hover) {
+  [data-lift]:hover { translate: 0 -6px !important; box-shadow: 0 30px 60px -32px rgb(30 68 17 / .45); }
+}
+[data-lift].is-inview { box-shadow: 0 24px 50px -32px rgb(30 68 17 / .4); }
+
+/* Buttons fill from the left */
+.btn { background-image: linear-gradient(var(--btn-fill, #1E4411), var(--btn-fill, #1E4411)); background-repeat: no-repeat; background-size: 0% 100%; background-position: left; transition: background-size .45s cubic-bezier(.2,.7,.2,1), color .3s, border-color .3s, transform .3s; }
+.btn:hover { background-size: 100% 100%; }
+.btn-primary:hover { background-color: var(--green-900); }
+.btn-ghost { --btn-fill: var(--green-900); }
+.btn-ghost:hover { color: var(--ivory); border-color: var(--green-900); }
+.bg-ivory.btn { --btn-fill: var(--cream); }
+
+/* Hidden-before-animation states: only with JS running and motion allowed */
+.w { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .08em; margin-bottom: -.08em; }
+.wi { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  html.js:not(.motion-off) [data-wipe] { clip-path: inset(100% 0 0 0); }
+  html.js:not(.motion-off) [data-split] .wi { transform: translateY(110%); }
+}

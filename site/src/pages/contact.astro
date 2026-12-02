@@ -65,13 +65,13 @@ const types = ['Product enquiry', 'Custom formulation', 'Sample request', 'Other
         </div>
 
         <aside class="lg:col-span-4 space-y-5">
-          <div class="side-card" data-reveal>
+          <div class="side-card" data-lift data-reveal>
             <p class="eyebrow">Email</p>
             <a href={`mailto:${site.email}`} class="mt-2 block font-display text-[1.45rem] text-green-900 break-all hover:underline underline-offset-4">{site.email}</a>
             {WHATSAPP && <a href={`https://wa.me/${WHATSAPP}`} target="_blank" rel="noopener" class="btn btn-primary mt-5 w-full justify-center">Chat on WhatsApp</a>}
           </div>
           {site.offices.map((o) => (
-            <div class="side-card" data-reveal>
+            <div class="side-card" data-lift data-reveal>
               <p class="eyebrow">{o.label}</p>
               <address class="mt-3 not-italic leading-relaxed">{o.address}</address>
               <a href={mapLink(o.address)} target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-green-900 hover:underline underline-offset-4">View on map <span aria-hidden="true">↗</span></a>

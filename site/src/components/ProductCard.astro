@@ -3,7 +3,7 @@ import type { Product } from '../data/products/index';
 interface Props { p: Product }
 const { p } = Astro.props;
 ---
-<article class="product-card" data-product data-id={p.id}>
+<article class="product-card" data-lift data-product data-id={p.id}>
   <div class="flex items-center justify-between gap-2 text-[.7rem] uppercase tracking-[.16em] text-muted">
     <span data-f="group">{p.group}</span>
     {p.part && <span class="pc-part" data-f="part">{p.part}</span>}

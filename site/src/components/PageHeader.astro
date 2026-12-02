@@ -14,7 +14,7 @@ const { eyebrow, title, intro, image, alt } = Astro.props;
     {image && (
       <div class="lg:col-span-5">
         <div class="ph-frame" data-reveal>
-          <img src={image} alt={alt} width="1200" height="900" loading="eager" data-placeholder="stock" class="h-full w-full object-cover" />
+          <img src={image} alt={alt} width="1200" height="900" loading="eager" data-placeholder="stock" data-wipe class="h-full w-full object-cover" />
         </div>
       </div>
     )}

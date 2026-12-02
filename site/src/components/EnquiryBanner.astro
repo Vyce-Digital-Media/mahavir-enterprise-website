@@ -7,7 +7,7 @@ import { enquiry } from '../data/home';
       <div aria-hidden="true" class="banner-leaf"></div>
       <div class="relative z-10 max-w-2xl">
         <p class="eyebrow !text-[#BFD3A6]">Business Enquiries</p>
-        <h2 class="mt-4 text-[clamp(2.2rem,4.6vw,3.8rem)] leading-[1.02] text-ivory">{enquiry.title}</h2>
+        <h2 data-split class="mt-4 text-[clamp(2.2rem,4.6vw,3.8rem)] leading-[1.02] text-ivory">{enquiry.title}</h2>
         <p class="mt-5 text-cream/80 leading-relaxed max-w-lg">{enquiry.text}</p>
       </div>
       <a href={enquiry.href} class="btn relative z-10 mt-10 bg-ivory text-green-900 hover:bg-cream lg:mt-0 shrink-0">{enquiry.cta} <span class="arr" aria-hidden="true">→</span></a>
