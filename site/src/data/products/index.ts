@@ -4,7 +4,7 @@
 import data from './raw-materials.json' with { type: 'json' };
 
 export type Group = 'Indian Herbs' | 'Imported Herbs' | 'Unani Herbs' | 'Spices' | 'Herbal Oils' | 'Natural Minerals';
-export type Product = { id: string; name: string; group: Group; botanical?: string; english?: string; part?: string };
+export type Product = { id: string; name: string; group: Group; botanical?: string; english?: string; part?: string; image?: string };
 
 export const GROUPS: Group[] = ['Indian Herbs', 'Imported Herbs', 'Unani Herbs', 'Spices', 'Herbal Oils', 'Natural Minerals'];
 export const products = data as Product[];

@@ -48,11 +48,18 @@ h1,h2,h3,.font-display { font-family: var(--font-display); font-weight: 500; let
 
 /* ---------- Catalogue ---------- */
 html:not(.js) .js-only { display: none !important; }
-.product-card { position: relative; display: flex; flex-direction: column; padding: 1.5rem; border-radius: 20px; background: var(--ivory); border: 1px solid rgb(31 42 28 / .09); transition: translate .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, border-color .45s; }
-.product-card::before { content: ""; position: absolute; left: 1.5rem; right: 1.5rem; top: 0; height: 2px; background: var(--green-700); transform: scaleX(0); transform-origin: left; transition: transform .5s; }
+.product-card { position: relative; display: flex; flex-direction: column; overflow: hidden; border-radius: 20px; background: var(--ivory); border: 1px solid rgb(31 42 28 / .09); transition: translate .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, border-color .45s; }
+.product-card::before { content: ""; position: absolute; z-index: 1; left: 1.5rem; right: 1.5rem; top: 0; height: 2px; background: var(--green-700); transform: scaleX(0); transform-origin: left; transition: transform .5s; }
 .product-card:hover { border-color: rgb(46 101 26 / .22); }
 .product-card:hover::before, .product-card.is-inview::before { transform: scaleX(1); }
+.pc-body { display: flex; flex-direction: column; flex: 1; padding: 1.25rem 1.5rem 1.5rem; }
+.pc-media { aspect-ratio: 4 / 3; overflow: hidden; background: var(--cream); }
+.pc-media:empty { display: none; }
+.pc-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s cubic-bezier(.2,.7,.2,1); }
+.product-card:hover .pc-media img { transform: scale(1.05); }
 .pc-spacer { flex: 1 0 1.4rem; }
+/* Client section images are wide with the subject on the right: keep it in frame when cropped. */
+.client-img { object-position: 72% 50%; }
 .pc-part { padding: .2rem .55rem; border-radius: 999px; background: var(--cream); letter-spacing: .08em; text-transform: none; font-size: .72rem; }
 .pc-add { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1rem; border-radius: 999px; font-size: .82rem; font-weight: 500; border: 1px solid rgb(31 42 28 / .18); transition: background .3s, color .3s, border-color .3s; }
 .pc-add:hover { border-color: var(--green-900); color: var(--green-900); }

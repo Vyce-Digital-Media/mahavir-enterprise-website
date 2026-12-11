@@ -1,6 +1,8 @@
 ---
+import { imgAttrs } from '../scripts/photo';
 interface Props { eyebrow: string; title: string; intro: string; image?: string; alt?: string }
 const { eyebrow, title, intro, image, alt } = Astro.props;
+const media = image ? imgAttrs(image) : undefined;
 ---
 <section class="page-header relative overflow-hidden pt-36 pb-16 md:pt-44 md:pb-20">
   <div aria-hidden="true" class="ph-orb"></div>
@@ -14,7 +16,7 @@ const { eyebrow, title, intro, image, alt } = Astro.props;
     {image && (
       <div class="lg:col-span-5">
         <div class="ph-frame" data-reveal>
-          <img src={image} alt={alt} width="1200" height="900" loading="eager" data-placeholder="stock" data-wipe class="h-full w-full object-cover" />
+          <img src={media!.src} srcset={media!.srcset} sizes="(min-width: 1024px) 40vw, 92vw" alt={alt} width="1200" height="900" loading="eager" fetchpriority="high" data-placeholder={media!.srcset ? undefined : 'stock'} data-wipe class="client-img h-full w-full object-cover" />
         </div>
       </div>
     )}

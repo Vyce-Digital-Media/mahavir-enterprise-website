@@ -1,7 +1,8 @@
 // Home page content. Copy adapted from the client's docs:
 // "Mahavir enterprise content.docx" and "Mahavir website data.docx".
 // Items marked `draft: true` still need client review.
-// Images under /images/stock/ are placeholders, to be replaced with the client's photos.
+// Images under /images/stock/ are placeholders. Paths without an extension are the client's
+// images under /images/sections/ (made by tools/process-client-images.mjs).
 
 export const site = {
   name: 'Mahavir Enterprise',
@@ -39,13 +40,13 @@ export const hero = {
 };
 
 export const categories = [
-  { title: 'Botanical Raw Materials', blurb: 'Indian, imported and Unani herbs, selected by species and season.', href: '/botanical-raw-materials', image: '/images/stock/stock-cat-1.jpg', alt: 'Dried roots and bark used as botanical raw materials' },
-  { title: 'Powders, Tea Cuts & Tinctures', blurb: 'Processed formats ready for further use and formulation.', href: '/powders-tea-cuts-tinctures', image: '/images/stock/stock-cat-2.jpg', alt: 'Bowls of fine herbal powders' },
-  { title: 'Health Formulations', blurb: 'Formulation concepts across twelve health categories.', href: '/health-formulations', image: '/images/stock/stock-cat-3.jpg', alt: 'Herbal capsules beside fresh leaves' },
-  { title: 'Clinically Studied Branded Ingredients', blurb: 'Imported, research-backed branded extracts.', href: '/branded-ingredients', image: '/images/stock/stock-cat-4.jpg', alt: 'Botanical extract in laboratory glassware' },
-  { title: 'CO₂ Extracts & Oleoresins', blurb: 'Concentrated botanical actives with consistent quality.', href: '/co2-extracts-oleoresins', image: '/images/stock/stock-cat-5.jpg', alt: 'Amber botanical oil in a glass dropper bottle' },
-  { title: 'Debittered Phytochemicals', blurb: 'Botanical benefits with an improved taste profile.', href: '/debittered-phytochemicals', image: '/images/stock/stock-cat-6.jpg', alt: 'Green botanical leaves and a fine extract powder' },
-  { title: 'R&D & Custom Formulation', blurb: 'Custom development, sampling and documentation support.', href: '/rnd-technical-support', image: '/images/stock/stock-cat-7.jpg', alt: 'Researcher examining plant samples in a laboratory' },
+  { title: 'Botanical Raw Materials', blurb: 'Indian, imported and Unani herbs, selected by species and season.', href: '/botanical-raw-materials', image: '/images/sections/botanical-raw-materials', alt: 'Green herbal powder in a wooden bowl with fresh leaves' },
+  { title: 'Powders, Tea Cuts & Tinctures', blurb: 'Processed formats ready for further use and formulation.', href: '/powders-tea-cuts-tinctures', image: '/images/sections/powders-tea-cuts-tinctures', alt: 'Dried tea cut herbs in a bowl beside tincture bottles' },
+  { title: 'Health Formulations', blurb: 'Formulation concepts across twelve health categories.', href: '/health-formulations', image: '/images/sections/health-formulations', alt: 'Fresh herbs with a stone mortar and pestle' },
+  { title: 'Clinically Studied Branded Ingredients', blurb: 'Imported, research-backed branded extracts.', href: '/branded-ingredients', image: '/images/sections/branded-ingredients', alt: 'Herbal capsules and softgels beside a botanical extract' },
+  { title: 'CO₂ Extracts & Oleoresins', blurb: 'Concentrated botanical actives with consistent quality.', href: '/co2-extracts-oleoresins', image: '/images/sections/co2-extracts-oleoresins', alt: 'Amber botanical oil in a glass dropper bottle' },
+  { title: 'Debittered Phytochemicals', blurb: 'Botanical benefits with an improved taste profile.', href: '/debittered-phytochemicals', image: '/images/sections/debittered-phytochemicals', alt: 'Fine extract powder in a bowl with green leaves' },
+  { title: 'R&D & Custom Formulation', blurb: 'Custom development, sampling and documentation support.', href: '/rnd-technical-support', image: '/images/sections/rnd-card', alt: 'Fresh leaves in a glass dish in a laboratory' },
 ];
 
 export const why = {
@@ -55,8 +56,8 @@ export const why = {
     'Mahavir is a traditional house specialising in standardised and botanical herbs, with decades of experience in supplying quality herbs across India.',
     'Our collection centre is in Chhota Udepur, Gujarat, a region surrounded by nearly 200 km of wild forest. It is one of the most suitable places in India for sourcing raw herbs, and our team collects them under personal supervision.',
   ],
-  image: '/images/stock/stock-why-1.jpg',
-  alt: 'Dense green forest canopy in Gujarat',
+  image: '/images/sections/forest-area',
+  alt: 'Misty forest canopy around Chhota Udepur',
 };
 
 export const features = [
@@ -106,8 +107,8 @@ export const rnd = {
   title: 'From ingredient to formulation',
   text: 'We support customers with custom formulation, sampling and documentation. You get the right botanical for your application, along with the technical information to use it well.',
   points: ['Custom formulation', 'Sampling before scale', 'Technical documentation', 'Specification matching'],
-  image: '/images/stock/stock-rnd-1.jpg',
-  alt: 'Laboratory glassware with botanical extracts',
+  image: '/images/sections/rnd-technical-support',
+  alt: 'Researcher testing a green botanical extract in a laboratory',
 };
 
 export const industries = ['Ayurveda', 'Unani', 'Nutraceuticals', 'Pharmaceuticals', 'Food & Beverage', 'Cosmetics & Personal Care'];

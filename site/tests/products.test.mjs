@@ -55,8 +55,29 @@ test('parts() returns normalised part values', async () => {
 });
 test('uncertain identifications are flagged VERIFY for the client', async () => {
   const csv = await readFile(new URL('../../docs/client-review/botanical-name-corrections.csv', import.meta.url), 'utf8');
-  for (const name of ['Kulthi', 'Kamarkas']) {
+  for (const name of ['Kamarkas']) {
     const row = csv.split('\n').find((r) => r.split(',')[1] === name);
     assert.ok(row && /VERIFY/.test(row), `${name} flagged`);
+  }
+});
+
+test('client photo names applied: Kulthi is horse gram', async () => {
+  const { products } = await mod();
+  assert.equal(products.find((p) => p.name === 'Kulthi')?.botanical, 'Macrotyloma uniflorum');
+});
+test('every product has a photo at two sizes', async () => {
+  const { access } = await import('node:fs/promises');
+  const { products } = await mod();
+  for (const p of products) {
+    assert.equal(p.image, `/images/products/${p.id}`, p.id);
+    for (const w of [480, 800]) await access(new URL(`../public${p.image}-${w}.webp`, import.meta.url));
+  }
+});
+test('no orphan product photos', async () => {
+  const { readdir } = await import('node:fs/promises');
+  const { products } = await mod();
+  const ids = new Set(products.map((p) => p.id));
+  for (const f of await readdir(new URL('../public/images/products/', import.meta.url))) {
+    assert.ok(ids.has(f.replace(/-(480|800)\.webp$/, '')), f);
   }
 });

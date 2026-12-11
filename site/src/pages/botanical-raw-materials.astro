@@ -15,7 +15,7 @@ const partList = parts(products);
 <Base title="Botanical Raw Materials — Mahavir Enterprise" description="Indian, imported and Unani herbs, spices, herbal oils and natural minerals from Mahavir Enterprise. Search the full list and send an enquiry.">
   <Header />
   <main id="main">
-    <PageHeader eyebrow="Our Products" title="Botanical Raw Materials" intro="Indian, imported and Unani herbs, spices, herbal oils and natural minerals, selected by species and season. Search the list, add what you need to your enquiry, and our team will share specifications." image="/images/stock/stock-cat-1.jpg" alt="Dried roots and bark used as botanical raw materials">
+    <PageHeader eyebrow="Our Products" title="Botanical Raw Materials" intro="Indian, imported and Unani herbs, spices, herbal oils and natural minerals, selected by species and season. Search the list, add what you need to your enquiry, and our team will share specifications." image="/images/sections/botanical-raw-materials" alt="Green herbal powder in a wooden bowl with fresh leaves">
       <p class="mt-6 text-sm text-muted" data-reveal><strong class="font-display text-2xl text-ink">{products.length}</strong> materials across {GROUPS.length} groups</p>
     </PageHeader>
 
@@ -47,7 +47,7 @@ const partList = parts(products);
         <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-grid>
           {first.map((p, i) => (
             <Fragment>
-              <ProductCard p={p} />
+              <ProductCard p={p} eager={i < 3} />
               {(i + 1) % 6 === 0 && i + 1 < products.length && (
                 <aside class="inline-enquiry" data-inline-enquiry>
                   <p class="font-display text-xl">Need a specific grade, specification or bulk quantity?</p>
@@ -74,7 +74,7 @@ const partList = parts(products);
   </main>
   <Footer />
 
-  <template id="tpl-card"><ProductCard p={{ id: '', name: '', group: 'Indian Herbs', botanical: ' ', english: ' ', part: ' ' }} /></template>
+  <template id="tpl-card"><ProductCard p={{ id: '', name: '', group: 'Indian Herbs', botanical: ' ', english: ' ', part: ' ', image: '/images/products/x' }} /></template>
   <template id="tpl-banner">
     <aside class="inline-enquiry" data-inline-enquiry>
       <p class="font-display text-xl">Need a specific grade, specification or bulk quantity?</p>

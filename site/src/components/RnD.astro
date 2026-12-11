@@ -1,6 +1,8 @@
 ---
 import { rnd, industries } from '../data/home';
 import Marquee from './Marquee.astro';
+import { imgAttrs } from '../scripts/photo';
+const m = imgAttrs(rnd.image);
 ---
 <section id="rnd" class="py-24 md:py-32 bg-cream/60 border-y hairline">
   <div class="container-x grid gap-14 lg:grid-cols-12 lg:items-center">
@@ -19,7 +21,7 @@ import Marquee from './Marquee.astro';
     </div>
     <div class="lg:col-span-6 order-1 lg:order-2">
       <div class="rnd-frame" data-reveal>
-        <img src={rnd.image} alt={rnd.alt} width="1200" height="1000" loading="lazy" decoding="async" data-placeholder="stock" data-wipe data-parallax class="h-full w-full object-cover scale-110" />
+        <img src={m.src} srcset={m.srcset} sizes="(min-width: 1024px) 48vw, 92vw" alt={rnd.alt} width="1200" height="1000" loading="lazy" decoding="async" data-placeholder={m.srcset ? undefined : 'stock'} data-wipe data-parallax class="client-img h-full w-full object-cover scale-110" />
       </div>
     </div>
   </div>

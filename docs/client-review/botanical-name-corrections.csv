@@ -76,18 +76,18 @@ Indian Herbs,Unnab (Kola),ZIZYPHUS SATIVA,Ziziphus sativa,Spelling corrected
 Indian Herbs,Vavding,EMBLICA RIBES,Embelia ribes,Spelling corrected
 Imported Herbs,Suranjan,COLCHIUM LUTEUM,Colchicum luteum,Spelling corrected
 Imported Herbs,Vanshlochan,BAMBUSA BAMBAS,Bambusa bambos,Spelling corrected
-Imported Herbs,Salab Misri,ORCHIS LAXITLORA,Orchis laxiflora,Spelling corrected
+Imported Herbs,Salab Misri,ORCHIS LAXITLORA,Orchis latifolia,Updated to match the name on your product photo (was corrected to Orchis laxiflora)
 Imported Herbs,Shaqaqul Misri,PASTINACA SECAUL,Pastinaca secacul,Spelling corrected
 Imported Herbs,Kababchini,PIPER CUBECA,Piper cubeba,Spelling corrected
 Imported Herbs,Mazu,QUERCUS INBECTONA,Quercus infectoria,Spelling corrected
-Imported Herbs,Unnab (Imported),ZIZAPHUS SATIVA,Ziziphus sativa,Spelling corrected
+Imported Herbs,Unnab (Imported),ZIZAPHUS SATIVA,Ziziphus jujuba,Updated to match the name on your product photo (Ziziphus sativa is an older name for the same plant)
 Imported Herbs,Aqarqarha,ANACYCLUS PYROTHEUM,Anacyclus pyrethrum,Spelling corrected
 Imported Herbs,Bahman Safed & Surkh,CONTAUREA BHEEN,Centaurea behen,Spelling corrected
 Imported Herbs,Usara Revand,RHEUM EODIA,Rheum emodi,Spelling corrected
 Imported Herbs,Ustukhuddus,LAVANDUTA STEOCHAS,Lavandula stoechas,Spelling corrected
 Imported Herbs,Habb-ul-Ghar,PAURUS NOBLIS,Laurus nobilis,Spelling corrected
 Imported Herbs,Ood-e-Salib,PAEONEA OFFICINALIS,Paeonia officinalis,Spelling corrected
-Imported Herbs,Balsan (Roghan Oil),COMMIPHORA OPOBALSAMINI,Commiphora opobalsamum,Spelling corrected
+Imported Herbs,Balsan (Roghan Oil),COMMIPHORA OPOBALSAMINI,Commiphora gileadensis,Updated to match the name on your product photo (Commiphora opobalsamum is an older name for the same plant)
 Imported Herbs,Dam-ul-Akhwain,DRAECONA CINNABARI,Dracaena cinnabari,Spelling corrected
 Imported Herbs,Anisoon,PIMPINALLA ANISUM,Pimpinella anisum,Spelling corrected
 Unani Herbs,Atees,ACONITUM HETEROPHYLUM,Aconitum heterophyllum,Spelling corrected
@@ -104,7 +104,7 @@ Unani Herbs,Halela Zard,TERMINLIA CHEBULA,Terminalia chebula,Spelling corrected
 Unani Herbs,Jauzbuwa,MYRISTICA FRAGRANCE,Myristica fragrans,Spelling corrected
 Unani Herbs,Katan,LINUM USIUSITATISSIMUM,Linum usitatissimum,Spelling corrected
 Unani Herbs,Kababchini (Unani),PIPER CUBECA,Piper cubeba,Spelling corrected
-Unani Herbs,Kulthi,VIGNA UNQUICULATA,Vigna unguiculata,VERIFY: Kulthi is usually horse gram (Macrotyloma uniflorum); Vigna unguiculata is cowpea
+Unani Herbs,Kulthi,VIGNA UNQUICULATA,Macrotyloma uniflorum,Mislabel: Kulthi is horse gram. Updated to match the name on your product photo
 Unani Herbs,Muqil,COMMIPHORA WIGHTI,Commiphora wightii,Spelling corrected
 Unani Herbs,Pambadana,GOSSIPIUM HEREBECUM,Gossypium herbaceum,Spelling corrected
 Unani Herbs,Qinnab,CANNABIS SATIVA,Cannabis sativa,LEGAL CHECK: cannabis leaf listing — confirm the client can list this publicly

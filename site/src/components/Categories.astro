@@ -1,5 +1,6 @@
 ---
 import { categories } from '../data/home';
+import { imgAttrs } from '../scripts/photo';
 ---
 <section id="categories" class="py-24 md:py-32 bg-cream/60 border-y hairline">
   <div class="container-x">
@@ -12,10 +13,10 @@ import { categories } from '../data/home';
     </div>
 
     <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      {categories.map((c, i) => (
+      {categories.map((c, i) => { const m = imgAttrs(c.image); return (
         <a href={c.href} class="category-card group" data-lift data-tilt data-reveal>
           <div class="cc-media">
-            <img src={c.image} alt={c.alt} width="900" height="1100" loading="lazy" decoding="async" data-placeholder="stock" data-wipe class="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.07]" />
+            <img src={m.src} srcset={m.srcset} sizes="(min-width: 1024px) 24vw, (min-width: 640px) 46vw, 92vw" alt={c.alt} width="900" height="1100" loading="lazy" decoding="async" data-placeholder={m.srcset ? undefined : 'stock'} data-wipe class="client-img h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.07]" />
             <span class="cc-num">{String(i + 1).padStart(2, '0')}</span>
           </div>
           <div class="p-5">
@@ -24,7 +25,7 @@ import { categories } from '../data/home';
             <span class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-green-900">Explore <span class="arr transition-transform group-hover:translate-x-1" aria-hidden="true">→</span></span>
           </div>
         </a>
-      ))}
+      ); })}
       <a href="/contact" class="category-card--enquire group" data-reveal>
         <span class="eyebrow !text-cream/70">Can't find it?</span>
         <span class="font-display text-[2rem] leading-tight text-ivory">Send us your requirement</span>

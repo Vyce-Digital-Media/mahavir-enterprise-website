@@ -4,8 +4,9 @@ import { loadHome, loadPage, loadCss } from './helpers.mjs';
 
 const pages = async () => [await loadHome(), await loadPage('/botanical-raw-materials'), await loadPage('/about'), await loadPage('/contact')];
 
+// Product photos are excluded: cards are re-rendered by search and filters after the wipe runs.
 test('every content image wipes in', async () => {
-  for (const doc of await pages()) for (const img of doc.querySelectorAll('main img')) assert.ok(img.hasAttribute('data-wipe'), img.getAttribute('src'));
+  for (const doc of await pages()) for (const img of doc.querySelectorAll('main img:not(.pc-media img)')) assert.ok(img.hasAttribute('data-wipe'), img.getAttribute('src'));
 });
 test('visible h2 headings split into words', async () => {
   for (const doc of await pages()) for (const h of doc.querySelectorAll('main h2:not(.sr-only)')) assert.ok(h.hasAttribute('data-split'), h.textContent.trim().slice(0, 40));

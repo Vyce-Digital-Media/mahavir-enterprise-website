@@ -5,21 +5,24 @@
   "group": "Indian Herbs",
   "botanical": "Adhatoda vasica",
   "english": "Vasaka",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/adusa"
  },
  {
   "id": "agar",
   "name": "Agar",
   "group": "Indian Herbs",
   "botanical": "Aquilaria agallocha",
-  "english": "Eagle Wood"
+  "english": "Eagle Wood",
+  "image": "/images/products/agar"
  },
  {
   "id": "ajmod",
   "name": "Ajmod",
   "group": "Indian Herbs",
   "botanical": "Apium leptophyllum",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/ajmod"
  },
  {
   "id": "akarkara",
@@ -27,7 +30,8 @@
   "group": "Indian Herbs",
   "botanical": "Anacyclus pyrethrum",
   "english": "Pellitory",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/akarkara"
  },
  {
   "id": "akhrot",
@@ -35,7 +39,8 @@
   "group": "Indian Herbs",
   "botanical": "Juglans regia",
   "english": "Walnut",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/akhrot"
  },
  {
   "id": "aloe",
@@ -43,14 +48,16 @@
   "group": "Indian Herbs",
   "botanical": "Aloe barbadensis",
   "english": "Aloe",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/aloe"
  },
  {
   "id": "alsi",
   "name": "Alsi",
   "group": "Indian Herbs",
   "botanical": "Linum usitatissimum",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/alsi"
  },
  {
   "id": "amaltas",
@@ -58,7 +65,8 @@
   "group": "Indian Herbs",
   "botanical": "Cassia fistula",
   "english": "Indian Laburnum",
-  "part": "Pulp"
+  "part": "Pulp",
+  "image": "/images/products/amaltas"
  },
  {
   "id": "amba-haldi",
@@ -66,7 +74,8 @@
   "group": "Indian Herbs",
   "botanical": "Curcuma amada",
   "english": "Mango Ginger",
-  "part": "Rhizome"
+  "part": "Rhizome",
+  "image": "/images/products/amba-haldi"
  },
  {
   "id": "amla",
@@ -74,7 +83,8 @@
   "group": "Indian Herbs",
   "botanical": "Emblica officinalis",
   "english": "Emblic Myrobalan",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/amla"
  },
  {
   "id": "anantmool",
@@ -82,7 +92,8 @@
   "group": "Indian Herbs",
   "botanical": "Hemidesmus indicus",
   "english": "Indian Sarsaparilla",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/anantmool"
  },
  {
   "id": "anar",
@@ -90,21 +101,24 @@
   "group": "Indian Herbs",
   "botanical": "Punica granatum",
   "english": "Pomegranate",
-  "part": "Seed / Peel"
+  "part": "Seed / Peel",
+  "image": "/images/products/anar"
  },
  {
   "id": "annatto",
   "name": "Annatto",
   "group": "Indian Herbs",
   "botanical": "Bixa orellana",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/annatto"
  },
  {
   "id": "apricot",
   "name": "Apricot",
   "group": "Indian Herbs",
   "botanical": "Prunus armeniaca",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/apricot"
  },
  {
   "id": "arjun",
@@ -112,20 +126,23 @@
   "group": "Indian Herbs",
   "botanical": "Terminalia arjuna",
   "english": "Arjuna",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/arjun"
  },
  {
   "id": "arni",
   "name": "Arni",
   "group": "Indian Herbs",
   "botanical": "Clerodendrum phlomidis",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/arni"
  },
  {
   "id": "amalvetas",
   "name": "Amalvetas",
   "group": "Indian Herbs",
-  "botanical": "Garcinia pedunculata"
+  "botanical": "Garcinia pedunculata",
+  "image": "/images/products/amalvetas"
  },
  {
   "id": "ashok",
@@ -133,14 +150,16 @@
   "group": "Indian Herbs",
   "botanical": "Saraca indica",
   "english": "Ashoka",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/ashok"
  },
  {
   "id": "apamarg",
   "name": "Apamarg",
   "group": "Indian Herbs",
   "botanical": "Achyranthes aspera",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/apamarg"
  },
  {
   "id": "ashwagandha",
@@ -148,7 +167,8 @@
   "group": "Indian Herbs",
   "botanical": "Withania somnifera",
   "english": "Withania",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/ashwagandha"
  },
  {
   "id": "atis-bitter",
@@ -156,7 +176,8 @@
   "group": "Indian Herbs",
   "botanical": "Aconitum heterophyllum",
   "english": "Monkshood",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/atis-bitter"
  },
  {
   "id": "atis-mitha",
@@ -164,14 +185,16 @@
   "group": "Indian Herbs",
   "botanical": "Aconitum chasmanthum",
   "english": "Indian Napellus",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/atis-mitha"
  },
  {
   "id": "atis-nepali",
   "name": "Atis Nepali",
   "group": "Indian Herbs",
   "botanical": "Aconitum spp.",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/atis-nepali"
  },
  {
   "id": "babchi",
@@ -179,7 +202,8 @@
   "group": "Indian Herbs",
   "botanical": "Psoralea corylifolia",
   "english": "Psoralea",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/babchi"
  },
  {
   "id": "babul-gum",
@@ -187,14 +211,16 @@
   "group": "Indian Herbs",
   "botanical": "Acacia nilotica",
   "english": "Gum Arabic",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/babul-gum"
  },
  {
   "id": "babul-bark",
   "name": "Babul Bark",
   "group": "Indian Herbs",
   "botanical": "Acacia arabica",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/babul-bark"
  },
  {
   "id": "bach",
@@ -202,14 +228,16 @@
   "group": "Indian Herbs",
   "botanical": "Acorus calamus",
   "english": "Sweet Flag",
-  "part": "Rhizome"
+  "part": "Rhizome",
+  "image": "/images/products/bach"
  },
  {
   "id": "behman-lal",
   "name": "Behman Lal",
   "group": "Indian Herbs",
   "botanical": "Salvia haematodes",
-  "english": "Red Behman"
+  "english": "Red Behman",
+  "image": "/images/products/behman-lal"
  },
  {
   "id": "bael",
@@ -217,7 +245,8 @@
   "group": "Indian Herbs",
   "botanical": "Aegle marmelos",
   "english": "Bengal Quince",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/bael"
  },
  {
   "id": "bakul",
@@ -225,7 +254,8 @@
   "group": "Indian Herbs",
   "botanical": "Mimusops elengi",
   "english": "Bullet Wood",
-  "part": "Bark / Seed"
+  "part": "Bark / Seed",
+  "image": "/images/products/bakul"
  },
  {
   "id": "bala",
@@ -233,7 +263,8 @@
   "group": "Indian Herbs",
   "botanical": "Sida cordifolia",
   "english": "Country Mallow",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/bala"
  },
  {
   "id": "banfasha",
@@ -241,7 +272,8 @@
   "group": "Indian Herbs",
   "botanical": "Viola odorata",
   "english": "Sweet Violet",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/banfasha"
  },
  {
   "id": "bankakdi",
@@ -249,7 +281,8 @@
   "group": "Indian Herbs",
   "botanical": "Podophyllum hexandrum",
   "english": "Indian Podophyllum",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/bankakdi"
  },
  {
   "id": "baheda",
@@ -257,7 +290,8 @@
   "group": "Indian Herbs",
   "botanical": "Terminalia bellirica",
   "english": "Beleric Myrobalan",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/baheda"
  },
  {
   "id": "belladonna",
@@ -265,14 +299,16 @@
   "group": "Indian Herbs",
   "botanical": "Atropa belladonna",
   "english": "Belladonna",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/belladonna"
  },
  {
   "id": "bharangi",
   "name": "Bharangi",
   "group": "Indian Herbs",
   "botanical": "Clerodendrum serratum",
-  "part": "Bark / Root"
+  "part": "Bark / Root",
+  "image": "/images/products/bharangi"
  },
  {
   "id": "bhilama",
@@ -280,7 +316,8 @@
   "group": "Indian Herbs",
   "botanical": "Semecarpus anacardium",
   "english": "Marking Nut",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/bhilama"
  },
  {
   "id": "brahmi",
@@ -288,20 +325,23 @@
   "group": "Indian Herbs",
   "botanical": "Centella asiatica",
   "english": "Indian Pennywort",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/brahmi"
  },
  {
   "id": "chadila",
   "name": "Chadila",
   "group": "Indian Herbs",
-  "botanical": "Parmelia perlata"
+  "botanical": "Parmelia perlata",
+  "image": "/images/products/chadila"
  },
  {
   "id": "chaksu",
   "name": "Chaksu",
   "group": "Indian Herbs",
   "botanical": "Cassia absus",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/chaksu"
  },
  {
   "id": "chiraita",
@@ -309,7 +349,8 @@
   "group": "Indian Herbs",
   "botanical": "Swertia chirata",
   "english": "Indian Gentian",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/chiraita"
  },
  {
   "id": "chitrak",
@@ -317,7 +358,8 @@
   "group": "Indian Herbs",
   "botanical": "Plumbago zeylanica",
   "english": "Leadwort",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/chitrak"
  },
  {
   "id": "chobchini",
@@ -325,7 +367,8 @@
   "group": "Indian Herbs",
   "botanical": "Smilax china",
   "english": "China Root",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/chobchini"
  },
  {
   "id": "cinchona",
@@ -333,14 +376,16 @@
   "group": "Indian Herbs",
   "botanical": "Cinchona officinalis",
   "english": "Cinchona",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/cinchona"
  },
  {
   "id": "coleus",
   "name": "Coleus",
   "group": "Indian Herbs",
   "botanical": "Coleus forskohlii",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/coleus"
  },
  {
   "id": "daruhaldi",
@@ -348,7 +393,8 @@
   "group": "Indian Herbs",
   "botanical": "Berberis aristata",
   "english": "Barberry",
-  "part": "Stem"
+  "part": "Stem",
+  "image": "/images/products/daruhaldi"
  },
  {
   "id": "devdar",
@@ -356,7 +402,8 @@
   "group": "Indian Herbs",
   "botanical": "Cedrus deodara",
   "english": "Cedar Wood",
-  "part": "Wood"
+  "part": "Wood",
+  "image": "/images/products/devdar"
  },
  {
   "id": "dhai-phool",
@@ -364,7 +411,8 @@
   "group": "Indian Herbs",
   "botanical": "Woodfordia fruticosa",
   "english": "Fire Flame Bush",
-  "part": "Flower"
+  "part": "Flower",
+  "image": "/images/products/dhai-phool"
  },
  {
   "id": "dhaturo",
@@ -372,7 +420,8 @@
   "group": "Indian Herbs",
   "botanical": "Datura metel",
   "english": "Thorn Apple",
-  "part": "Seed / Whole Plant"
+  "part": "Seed / Whole Plant",
+  "image": "/images/products/dhaturo"
  },
  {
   "id": "dhawda",
@@ -380,7 +429,8 @@
   "group": "Indian Herbs",
   "botanical": "Anogeissus latifolia",
   "english": "Button Tree",
-  "part": "Gum"
+  "part": "Gum",
+  "image": "/images/products/dhawda"
  },
  {
   "id": "dikamali",
@@ -388,14 +438,16 @@
   "group": "Indian Herbs",
   "botanical": "Gardenia gummifera",
   "english": "Gummy Cape Jasmine",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/dikamali"
  },
  {
   "id": "gaj-pipal",
   "name": "Gaj Pipal",
   "group": "Indian Herbs",
   "botanical": "Scindapsus officinalis",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/gaj-pipal"
  },
  {
   "id": "gambhari",
@@ -403,7 +455,8 @@
   "group": "Indian Herbs",
   "botanical": "Gmelina arborea",
   "english": "Candahar Tree",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/gambhari"
  },
  {
   "id": "gorakhmundi",
@@ -411,14 +464,16 @@
   "group": "Indian Herbs",
   "botanical": "Sphaeranthus indicus",
   "english": "Indian Globe Thistle",
-  "part": "Flower"
+  "part": "Flower",
+  "image": "/images/products/gorakhmundi"
  },
  {
   "id": "gudmar",
   "name": "Gudmar",
   "group": "Indian Herbs",
   "botanical": "Gymnema sylvestre",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/gudmar"
  },
  {
   "id": "guggul",
@@ -426,14 +481,16 @@
   "group": "Indian Herbs",
   "botanical": "Commiphora mukul",
   "english": "Bdellium",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/guggul"
  },
  {
   "id": "gulab",
   "name": "Gulab",
   "group": "Indian Herbs",
   "botanical": "Rosa damascena",
-  "part": "Flower"
+  "part": "Flower",
+  "image": "/images/products/gulab"
  },
  {
   "id": "gaozaban",
@@ -441,7 +498,8 @@
   "group": "Indian Herbs",
   "botanical": "Onosma bracteatum",
   "english": "Cow's Tongue",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/gaozaban"
  },
  {
   "id": "harde",
@@ -449,27 +507,31 @@
   "group": "Indian Herbs",
   "botanical": "Terminalia chebula",
   "english": "Myrobalan",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/harde"
  },
  {
   "id": "harmal",
   "name": "Harmal",
   "group": "Indian Herbs",
   "botanical": "Peganum harmala",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/harmal"
  },
  {
   "id": "harshringar",
   "name": "Harshringar",
   "group": "Indian Herbs",
-  "botanical": "Nyctanthes arbor-tristis"
+  "botanical": "Nyctanthes arbor-tristis",
+  "image": "/images/products/harshringar"
  },
  {
   "id": "hauber",
   "name": "Hauber",
   "group": "Indian Herbs",
   "botanical": "Juniperus communis",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/hauber"
  },
  {
   "id": "heerabol",
@@ -477,14 +539,16 @@
   "group": "Indian Herbs",
   "botanical": "Commiphora myrrha",
   "english": "Myrrh",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/heerabol"
  },
  {
   "id": "indrajav",
   "name": "Indrajav",
   "group": "Indian Herbs",
   "botanical": "Holarrhena antidysenterica",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/indrajav"
  },
  {
   "id": "indrayan",
@@ -492,7 +556,8 @@
   "group": "Indian Herbs",
   "botanical": "Citrullus colocynthis",
   "english": "Colocynth",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/indrayan"
  },
  {
   "id": "isabgol",
@@ -500,7 +565,8 @@
   "group": "Indian Herbs",
   "botanical": "Plantago ovata",
   "english": "Spogel Seeds",
-  "part": "Seed / Husk"
+  "part": "Seed / Husk",
+  "image": "/images/products/isabgol"
  },
  {
   "id": "jamalgota",
@@ -508,7 +574,8 @@
   "group": "Indian Herbs",
   "botanical": "Croton tiglium",
   "english": "Purging Croton",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/jamalgota"
  },
  {
   "id": "jamun",
@@ -516,7 +583,8 @@
   "group": "Indian Herbs",
   "botanical": "Syzygium cumini",
   "english": "Black Plum",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/jamun"
  },
  {
   "id": "jatamansi",
@@ -524,14 +592,16 @@
   "group": "Indian Herbs",
   "botanical": "Nardostachys jatamansi",
   "english": "Nardus Root",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/jatamansi"
  },
  {
   "id": "jivanti",
   "name": "Jivanti",
   "group": "Indian Herbs",
   "botanical": "Leptadenia reticulata",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/jivanti"
  },
  {
   "id": "jhau",
@@ -539,14 +609,16 @@
   "group": "Indian Herbs",
   "botanical": "Tamarix dioica",
   "english": "Tamarix",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/jhau"
  },
  {
   "id": "kachnar",
   "name": "Kachnar",
   "group": "Indian Herbs",
   "botanical": "Bauhinia purpurea",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/kachnar"
  },
  {
   "id": "kachuro",
@@ -554,27 +626,31 @@
   "group": "Indian Herbs",
   "botanical": "Curcuma zedoaria",
   "english": "Zedoary",
-  "part": "Rhizome"
+  "part": "Rhizome",
+  "image": "/images/products/kachuro"
  },
  {
   "id": "kaiphal",
   "name": "Kaiphal",
   "group": "Indian Herbs",
   "botanical": "Myrica esculenta",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/kaiphal"
  },
  {
   "id": "kakrasing",
   "name": "Kakrasing",
   "group": "Indian Herbs",
-  "botanical": "Pistacia integerrima"
+  "botanical": "Pistacia integerrima",
+  "image": "/images/products/kakrasing"
  },
  {
   "id": "kaladana",
   "name": "Kaladana",
   "group": "Indian Herbs",
   "botanical": "Ipomoea nil",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/kaladana"
  },
  {
   "id": "kali-zeeri",
@@ -582,14 +658,16 @@
   "group": "Indian Herbs",
   "botanical": "Centratherum anthelminticum",
   "english": "Black Cumin",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/kali-zeeri"
  },
  {
   "id": "kali-musli",
   "name": "Kali Musli",
   "group": "Indian Herbs",
   "botanical": "Curculigo orchioides",
-  "english": "Black Musli"
+  "english": "Black Musli",
+  "image": "/images/products/kali-musli"
  },
  {
   "id": "kalmegh",
@@ -597,7 +675,8 @@
   "group": "Indian Herbs",
   "botanical": "Andrographis paniculata",
   "english": "Andrographis",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/kalmegh"
  },
  {
   "id": "kalonji",
@@ -605,7 +684,8 @@
   "group": "Indian Herbs",
   "botanical": "Nigella sativa",
   "english": "Nigella",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/kalonji"
  },
  {
   "id": "kamal-gatta",
@@ -613,7 +693,8 @@
   "group": "Indian Herbs",
   "botanical": "Nelumbo nucifera",
   "english": "Lotus",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/kamal-gatta"
  },
  {
   "id": "kamarkas",
@@ -621,7 +702,8 @@
   "group": "Indian Herbs",
   "botanical": "Salvia plebeia",
   "english": "Salvia",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/kamarkas"
  },
  {
   "id": "kapas",
@@ -629,34 +711,39 @@
   "group": "Indian Herbs",
   "botanical": "Gossypium arboreum",
   "english": "Cotton",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/kapas"
  },
  {
   "id": "kapurkachli",
   "name": "Kapurkachli",
   "group": "Indian Herbs",
-  "botanical": "Kaempferia galanga"
+  "botanical": "Kaempferia galanga",
+  "image": "/images/products/kapurkachli"
  },
  {
   "id": "karanj",
   "name": "Karanj",
   "group": "Indian Herbs",
   "botanical": "Pongamia glabra",
-  "english": "Indian Beech"
+  "english": "Indian Beech",
+  "image": "/images/products/karanj"
  },
  {
   "id": "karela",
   "name": "Karela",
   "group": "Indian Herbs",
   "botanical": "Momordica charantia",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/karela"
  },
  {
   "id": "kasondi",
   "name": "Kasondi",
   "group": "Indian Herbs",
   "botanical": "Cassia occidentalis",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/kasondi"
  },
  {
   "id": "kantkari",
@@ -664,21 +751,24 @@
   "group": "Indian Herbs",
   "botanical": "Solanum xanthocarpum",
   "english": "Febrifuge",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/kantkari"
  },
  {
   "id": "kesar",
   "name": "Kesar",
   "group": "Indian Herbs",
   "botanical": "Crocus sativus",
-  "english": "Saffron"
+  "english": "Saffron",
+  "image": "/images/products/kesar"
  },
  {
   "id": "khadir",
   "name": "Khadir",
   "group": "Indian Herbs",
   "botanical": "Acacia catechu",
-  "part": "Bark / Gum"
+  "part": "Bark / Gum",
+  "image": "/images/products/khadir"
  },
  {
   "id": "khus-vado",
@@ -686,28 +776,32 @@
   "group": "Indian Herbs",
   "botanical": "Vetiveria zizanioides",
   "english": "Cuscus Grass",
-  "part": "Grass"
+  "part": "Grass",
+  "image": "/images/products/khus-vado"
  },
  {
   "id": "khubkalan",
   "name": "Khubkalan",
   "group": "Indian Herbs",
   "botanical": "Sisymbrium irio",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/khubkalan"
  },
  {
   "id": "khurasani",
   "name": "Khurasani",
   "group": "Indian Herbs",
   "botanical": "Hyoscyamus niger",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/khurasani"
  },
  {
   "id": "kokum",
   "name": "Kokum",
   "group": "Indian Herbs",
   "botanical": "Garcinia indica",
-  "english": "Kokum Butter"
+  "english": "Kokum Butter",
+  "image": "/images/products/kokum"
  },
  {
   "id": "kawach",
@@ -715,7 +809,8 @@
   "group": "Indian Herbs",
   "botanical": "Mucuna pruriens",
   "english": "Cowhage",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/kawach"
  },
  {
   "id": "kupilu",
@@ -723,7 +818,8 @@
   "group": "Indian Herbs",
   "botanical": "Strychnos nux-vomica",
   "english": "Nux Vomica",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/kupilu"
  },
  {
   "id": "kulinjan",
@@ -731,14 +827,16 @@
   "group": "Indian Herbs",
   "botanical": "Alpinia galanga",
   "english": "Siamese Ginger",
-  "part": "Rhizome"
+  "part": "Rhizome",
+  "image": "/images/products/kulinjan"
  },
  {
   "id": "kurchi",
   "name": "Kurchi",
   "group": "Indian Herbs",
   "botanical": "Holarrhena antidysenterica",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/kurchi"
  },
  {
   "id": "kusum",
@@ -746,7 +844,8 @@
   "group": "Indian Herbs",
   "botanical": "Carthamus tinctorius",
   "english": "Safflower",
-  "part": "Flower"
+  "part": "Flower",
+  "image": "/images/products/kusum"
  },
  {
   "id": "kutki",
@@ -754,7 +853,8 @@
   "group": "Indian Herbs",
   "botanical": "Picrorhiza kurroa",
   "english": "Hellebore",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/kutki"
  },
  {
   "id": "kalihari",
@@ -762,7 +862,8 @@
   "group": "Indian Herbs",
   "botanical": "Gloriosa superba",
   "english": "Glory Lily",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/kalihari"
  },
  {
   "id": "lajwanti",
@@ -770,20 +871,23 @@
   "group": "Indian Herbs",
   "botanical": "Mimosa pudica",
   "english": "Sensitive Plant",
-  "part": "Seed / Whole Plant"
+  "part": "Seed / Whole Plant",
+  "image": "/images/products/lajwanti"
  },
  {
   "id": "lemon-grass",
   "name": "Lemon Grass",
   "group": "Indian Herbs",
   "botanical": "Cymbopogon citratus",
-  "english": "Lemon Grass"
+  "english": "Lemon Grass",
+  "image": "/images/products/lemon-grass"
  },
  {
   "id": "lasoda-sapistan",
   "name": "Lasoda (Sapistan)",
   "group": "Indian Herbs",
-  "botanical": "Cordia dichotoma"
+  "botanical": "Cordia dichotoma",
+  "image": "/images/products/lasoda-sapistan"
  },
  {
   "id": "lodhra",
@@ -791,7 +895,8 @@
   "group": "Indian Herbs",
   "botanical": "Symplocos racemosa",
   "english": "Symplocos",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/lodhra"
  },
  {
   "id": "mindhal",
@@ -799,7 +904,8 @@
   "group": "Indian Herbs",
   "botanical": "Catunaregam spinosa",
   "english": "Emetic Nut",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/mindhal"
  },
  {
   "id": "majith",
@@ -807,28 +913,32 @@
   "group": "Indian Herbs",
   "botanical": "Rubia cordifolia",
   "english": "Indian Madder",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/majith"
  },
  {
   "id": "maju",
   "name": "Maju",
   "group": "Indian Herbs",
   "botanical": "Quercus infectoria",
-  "english": "Dyer's Oak"
+  "english": "Dyer's Oak",
+  "image": "/images/products/maju"
  },
  {
   "id": "malkangni",
   "name": "Malkangni",
   "group": "Indian Herbs",
   "botanical": "Celastrus paniculatus",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/malkangni"
  },
  {
   "id": "meda",
   "name": "Meda",
   "group": "Indian Herbs",
   "botanical": "Polygonatum cirrhifolium",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/meda"
  },
  {
   "id": "mehndi",
@@ -836,7 +946,8 @@
   "group": "Indian Herbs",
   "botanical": "Lawsonia alba",
   "english": "Henna",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/mehndi"
  },
  {
   "id": "mochras",
@@ -844,7 +955,8 @@
   "group": "Indian Herbs",
   "botanical": "Salmalia malabarica",
   "english": "Silk Cotton",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/mochras"
  },
  {
   "id": "musta",
@@ -852,7 +964,8 @@
   "group": "Indian Herbs",
   "botanical": "Cyperus rotundus",
   "english": "Nut Grass",
-  "part": "Tuber"
+  "part": "Tuber",
+  "image": "/images/products/musta"
  },
  {
   "id": "mulethi",
@@ -860,7 +973,8 @@
   "group": "Indian Herbs",
   "botanical": "Glycyrrhiza glabra",
   "english": "Liquorice",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/mulethi"
  },
  {
   "id": "muskdana-latakasturi",
@@ -868,7 +982,8 @@
   "group": "Indian Herbs",
   "botanical": "Hibiscus abelmoschus",
   "english": "Musk Mallow",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/muskdana-latakasturi"
  },
  {
   "id": "nagkeshar",
@@ -876,7 +991,8 @@
   "group": "Indian Herbs",
   "botanical": "Mesua ferrea",
   "english": "Iron Wood",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/nagkeshar"
  },
  {
   "id": "neem",
@@ -884,7 +1000,8 @@
   "group": "Indian Herbs",
   "botanical": "Azadirachta indica",
   "english": "Margosa",
-  "part": "Seed / Bark / Leaf"
+  "part": "Seed / Bark / Leaf",
+  "image": "/images/products/neem"
  },
  {
   "id": "nirgundi",
@@ -892,14 +1009,16 @@
   "group": "Indian Herbs",
   "botanical": "Vitex negundo",
   "english": "Negundo",
-  "part": "Seed / Leaf"
+  "part": "Seed / Leaf",
+  "image": "/images/products/nirgundi"
  },
  {
   "id": "nir-brahmi",
   "name": "Nir Brahmi",
   "group": "Indian Herbs",
   "botanical": "Bacopa monnieri",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/nir-brahmi"
  },
  {
   "id": "nirmali",
@@ -907,7 +1026,8 @@
   "group": "Indian Herbs",
   "botanical": "Strychnos potatorum",
   "english": "Clearing Nut",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/nirmali"
  },
  {
   "id": "nisoth",
@@ -915,20 +1035,23 @@
   "group": "Indian Herbs",
   "botanical": "Operculina turpethum",
   "english": "Turpeth Root",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/nisoth"
  },
  {
   "id": "padmakasth",
   "name": "Padmakasth",
   "group": "Indian Herbs",
-  "botanical": "Rheum australe"
+  "botanical": "Rheum australe",
+  "image": "/images/products/padmakasth"
  },
  {
   "id": "pasanbhed",
   "name": "Pasanbhed",
   "group": "Indian Herbs",
   "botanical": "Bergenia ligulata",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/pasanbhed"
  },
  {
   "id": "palash",
@@ -936,7 +1059,8 @@
   "group": "Indian Herbs",
   "botanical": "Butea monosperma",
   "english": "Bastard Teak",
-  "part": "Gum / Seed / Flower"
+  "part": "Gum / Seed / Flower",
+  "image": "/images/products/palash"
  },
  {
   "id": "poonwar",
@@ -944,7 +1068,8 @@
   "group": "Indian Herbs",
   "botanical": "Cassia tora",
   "english": "Ringworm Plant",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/poonwar"
  },
  {
   "id": "pipli",
@@ -952,13 +1077,15 @@
   "group": "Indian Herbs",
   "botanical": "Piper longum",
   "english": "Long Pepper",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/pipli"
  },
  {
   "id": "priyangu",
   "name": "Priyangu",
   "group": "Indian Herbs",
-  "botanical": "Callicarpa macrophylla"
+  "botanical": "Callicarpa macrophylla",
+  "image": "/images/products/priyangu"
  },
  {
   "id": "punarnava",
@@ -966,33 +1093,38 @@
   "group": "Indian Herbs",
   "botanical": "Boerhavia diffusa",
   "english": "Spreading Hogweed",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/punarnava"
  },
  {
   "id": "putrajiva",
   "name": "Putrajiva",
   "group": "Indian Herbs",
-  "botanical": "Putranjiva roxburghii"
+  "botanical": "Putranjiva roxburghii",
+  "image": "/images/products/putrajiva"
  },
  {
   "id": "rasna",
   "name": "Rasna",
   "group": "Indian Herbs",
   "botanical": "Pluchea lanceolata",
-  "part": "Root / Leaf"
+  "part": "Root / Leaf",
+  "image": "/images/products/rasna"
  },
  {
   "id": "ratanjot",
   "name": "Ratanjot",
   "group": "Indian Herbs",
-  "botanical": "Onosma hispidum"
+  "botanical": "Onosma hispidum",
+  "image": "/images/products/ratanjot"
  },
  {
   "id": "ratti-chanothi-gunja",
   "name": "Ratti (Chanothi / Gunja)",
   "group": "Indian Herbs",
   "botanical": "Abrus precatorius",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/ratti-chanothi-gunja"
  },
  {
   "id": "reetha",
@@ -1000,7 +1132,8 @@
   "group": "Indian Herbs",
   "botanical": "Sapindus trifoliatus",
   "english": "Soap Nut",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/reetha"
  },
  {
   "id": "revanchini",
@@ -1008,7 +1141,8 @@
   "group": "Indian Herbs",
   "botanical": "Rheum emodi",
   "english": "Rhubarb",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/revanchini"
  },
  {
   "id": "rohitak",
@@ -1016,14 +1150,16 @@
   "group": "Indian Herbs",
   "botanical": "Tecomella undulata",
   "english": "Rohida",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/rohitak"
  },
  {
   "id": "safed-musli",
   "name": "Safed Musli",
   "group": "Indian Herbs",
   "botanical": "Chlorophytum arundinaceum",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/safed-musli"
  },
  {
   "id": "salab-gatta",
@@ -1031,14 +1167,16 @@
   "group": "Indian Herbs",
   "botanical": "Orchis spp.",
   "english": "Orchid",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/salab-gatta"
  },
  {
   "id": "salam-panjo",
   "name": "Salam Panjo",
   "group": "Indian Herbs",
   "botanical": "Dactylorhiza hatagirea",
-  "english": "Salep / Orchid"
+  "english": "Salep / Orchid",
+  "image": "/images/products/salam-panjo"
  },
  {
   "id": "salai",
@@ -1046,14 +1184,16 @@
   "group": "Indian Herbs",
   "botanical": "Boswellia serrata",
   "english": "Olibanum",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/salai"
  },
  {
   "id": "saptrangi",
   "name": "Saptrangi",
   "group": "Indian Herbs",
   "botanical": "Salacia chinensis",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/saptrangi"
  },
  {
   "id": "sarpgandha",
@@ -1061,14 +1201,16 @@
   "group": "Indian Herbs",
   "botanical": "Rauvolfia serpentina",
   "english": "Serpentina",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/sarpgandha"
  },
  {
   "id": "sarson",
   "name": "Sarson",
   "group": "Indian Herbs",
   "botanical": "Brassica spp.",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/sarson"
  },
  {
   "id": "shatavari",
@@ -1076,7 +1218,8 @@
   "group": "Indian Herbs",
   "botanical": "Asparagus racemosus",
   "english": "Asparagus",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/shatavari"
  },
  {
   "id": "senna",
@@ -1084,14 +1227,16 @@
   "group": "Indian Herbs",
   "botanical": "Cassia angustifolia",
   "english": "Tinnevelly Senna",
-  "part": "Leaf / Pods"
+  "part": "Leaf / Pods",
+  "image": "/images/products/senna"
  },
  {
   "id": "shankhpushpi",
   "name": "Shankhpushpi",
   "group": "Indian Herbs",
   "botanical": "Convolvulus pluricaulis",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/shankhpushpi"
  },
  {
   "id": "shikakai",
@@ -1099,7 +1244,8 @@
   "group": "Indian Herbs",
   "botanical": "Acacia concinna",
   "english": "Acacia",
-  "part": "Pods"
+  "part": "Pods",
+  "image": "/images/products/shikakai"
  },
  {
   "id": "sirish",
@@ -1107,27 +1253,31 @@
   "group": "Indian Herbs",
   "botanical": "Albizia lebbeck",
   "english": "Siris",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/sirish"
  },
  {
   "id": "somlata",
   "name": "Somlata",
   "group": "Indian Herbs",
   "botanical": "Ephedra vulgaris",
-  "english": "Ephedra"
+  "english": "Ephedra",
+  "image": "/images/products/somlata"
  },
  {
   "id": "shilajit",
   "name": "Shilajit",
   "group": "Indian Herbs",
-  "english": "Asphaltum"
+  "english": "Asphaltum",
+  "image": "/images/products/shilajit"
  },
  {
   "id": "shivlingi",
   "name": "Shivlingi",
   "group": "Indian Herbs",
   "botanical": "Bryonopsis laciniosa",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/shivlingi"
  },
  {
   "id": "tagar",
@@ -1135,7 +1285,8 @@
   "group": "Indian Herbs",
   "botanical": "Valeriana wallichii",
   "english": "Indian Valerian",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/tagar"
  },
  {
   "id": "talish-patra",
@@ -1143,7 +1294,8 @@
   "group": "Indian Herbs",
   "botanical": "Taxus baccata",
   "english": "Indian Silver Fir",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/talish-patra"
  },
  {
   "id": "tulsi",
@@ -1151,14 +1303,16 @@
   "group": "Indian Herbs",
   "botanical": "Ocimum sanctum",
   "english": "Sacred Basil",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/tulsi"
  },
  {
   "id": "ulatkambal",
   "name": "Ulatkambal",
   "group": "Indian Herbs",
   "botanical": "Abroma augusta",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/ulatkambal"
  },
  {
   "id": "unnab-kola",
@@ -1166,7 +1320,8 @@
   "group": "Indian Herbs",
   "botanical": "Ziziphus sativa",
   "english": "Jujube",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/unnab-kola"
  },
  {
   "id": "vavding",
@@ -1174,13 +1329,15 @@
   "group": "Indian Herbs",
   "botanical": "Embelia ribes",
   "english": "Embelia",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/vavding"
  },
  {
   "id": "vidarikand",
   "name": "Vidarikand",
   "group": "Indian Herbs",
-  "botanical": "Pueraria tuberosa"
+  "botanical": "Pueraria tuberosa",
+  "image": "/images/products/vidarikand"
  },
  {
   "id": "zufa",
@@ -1188,7 +1345,8 @@
   "group": "Indian Herbs",
   "botanical": "Hyssopus officinalis",
   "english": "Hyssop",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/zufa"
  },
  {
   "id": "suranjan",
@@ -1196,7 +1354,8 @@
   "group": "Imported Herbs",
   "botanical": "Colchicum luteum",
   "english": "Colchicum",
-  "part": "Corm"
+  "part": "Corm",
+  "image": "/images/products/suranjan"
  },
  {
   "id": "heerabol-imported",
@@ -1204,7 +1363,8 @@
   "group": "Imported Herbs",
   "botanical": "Commiphora myrrha",
   "english": "Myrrh",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/heerabol-imported"
  },
  {
   "id": "vanshlochan",
@@ -1212,14 +1372,16 @@
   "group": "Imported Herbs",
   "botanical": "Bambusa bambos",
   "english": "Bamboo Manna",
-  "part": "Manna"
+  "part": "Manna",
+  "image": "/images/products/vanshlochan"
  },
  {
   "id": "gaozaban-imported",
   "name": "Gaozaban (Imported)",
   "group": "Imported Herbs",
   "botanical": "Borago officinalis",
-  "part": "Leaf / Flower"
+  "part": "Leaf / Flower",
+  "image": "/images/products/gaozaban-imported"
  },
  {
   "id": "yashtimadhu",
@@ -1227,7 +1389,8 @@
   "group": "Imported Herbs",
   "botanical": "Glycyrrhiza glabra",
   "english": "Licorice",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/yashtimadhu"
  },
  {
   "id": "hauber-abhal",
@@ -1235,15 +1398,17 @@
   "group": "Imported Herbs",
   "botanical": "Juniperus communis",
   "english": "Juniper Berries",
-  "part": "Berries"
+  "part": "Berries",
+  "image": "/images/products/hauber-abhal"
  },
  {
   "id": "salab-misri",
   "name": "Salab Misri",
   "group": "Imported Herbs",
-  "botanical": "Orchis laxiflora",
+  "botanical": "Orchis latifolia",
   "english": "Salep",
-  "part": "Tuber"
+  "part": "Tuber",
+  "image": "/images/products/salab-misri"
  },
  {
   "id": "shaqaqul-misri",
@@ -1251,7 +1416,8 @@
   "group": "Imported Herbs",
   "botanical": "Pastinaca secacul",
   "english": "Wild Parsnip",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/shaqaqul-misri"
  },
  {
   "id": "kababchini",
@@ -1259,7 +1425,8 @@
   "group": "Imported Herbs",
   "botanical": "Piper cubeba",
   "english": "Cubeb",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/kababchini"
  },
  {
   "id": "mastagi",
@@ -1267,7 +1434,8 @@
   "group": "Imported Herbs",
   "botanical": "Pistacia lentiscus",
   "english": "Mastic",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/mastagi"
  },
  {
   "id": "mazu",
@@ -1275,7 +1443,8 @@
   "group": "Imported Herbs",
   "botanical": "Quercus infectoria",
   "english": "Oak Galls",
-  "part": "Gall"
+  "part": "Gall",
+  "image": "/images/products/mazu"
  },
  {
   "id": "chobchini-imported",
@@ -1283,15 +1452,17 @@
   "group": "Imported Herbs",
   "botanical": "Smilax china",
   "english": "China Root",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/chobchini-imported"
  },
  {
   "id": "unnab-imported",
   "name": "Unnab (Imported)",
   "group": "Imported Herbs",
-  "botanical": "Ziziphus sativa",
+  "botanical": "Ziziphus jujuba",
   "english": "Jujube",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/unnab-imported"
  },
  {
   "id": "aqarqarha",
@@ -1299,14 +1470,16 @@
   "group": "Imported Herbs",
   "botanical": "Anacyclus pyrethrum",
   "english": "Pellitory",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/aqarqarha"
  },
  {
   "id": "bahman-safed-surkh",
   "name": "Bahman Safed & Surkh",
   "group": "Imported Herbs",
   "botanical": "Centaurea behen",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/bahman-safed-surkh"
  },
  {
   "id": "usara-revand",
@@ -1314,7 +1487,8 @@
   "group": "Imported Herbs",
   "botanical": "Rheum emodi",
   "english": "Rhubarb",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/usara-revand"
  },
  {
   "id": "ustukhuddus",
@@ -1322,7 +1496,8 @@
   "group": "Imported Herbs",
   "botanical": "Lavandula stoechas",
   "english": "French Lavender",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/ustukhuddus"
  },
  {
   "id": "habb-ul-ghar",
@@ -1330,7 +1505,8 @@
   "group": "Imported Herbs",
   "botanical": "Laurus nobilis",
   "english": "Laurel",
-  "part": "Berries"
+  "part": "Berries",
+  "image": "/images/products/habb-ul-ghar"
  },
  {
   "id": "habb-ul-aas",
@@ -1338,7 +1514,8 @@
   "group": "Imported Herbs",
   "botanical": "Myrtus communis",
   "english": "Myrtle",
-  "part": "Berries"
+  "part": "Berries",
+  "image": "/images/products/habb-ul-aas"
  },
  {
   "id": "ood-e-salib",
@@ -1346,22 +1523,25 @@
   "group": "Imported Herbs",
   "botanical": "Paeonia officinalis",
   "english": "Paeonia",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/ood-e-salib"
  },
  {
   "id": "balsan-roghan-oil",
   "name": "Balsan (Roghan Oil)",
   "group": "Imported Herbs",
-  "botanical": "Commiphora opobalsamum",
+  "botanical": "Commiphora gileadensis",
   "english": "Balsam Tree",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/balsan-roghan-oil"
  },
  {
   "id": "badiyan-khatai",
   "name": "Badiyan Khatai",
   "group": "Imported Herbs",
   "botanical": "Illicium verum",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/badiyan-khatai"
  },
  {
   "id": "dam-ul-akhwain",
@@ -1369,7 +1549,8 @@
   "group": "Imported Herbs",
   "botanical": "Dracaena cinnabari",
   "english": "Dragon's Blood",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/dam-ul-akhwain"
  },
  {
   "id": "loban",
@@ -1377,7 +1558,8 @@
   "group": "Imported Herbs",
   "botanical": "Styrax benzoin",
   "english": "Benzoin",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/loban"
  },
  {
   "id": "anisoon",
@@ -1385,683 +1567,787 @@
   "group": "Imported Herbs",
   "botanical": "Pimpinella anisum",
   "english": "Aniseed",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/anisoon"
  },
  {
   "id": "atees",
   "name": "Atees",
   "group": "Unani Herbs",
   "botanical": "Aconitum heterophyllum",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/atees"
  },
  {
   "id": "asl-us-soos",
   "name": "Asl-us-Soos",
   "group": "Unani Herbs",
   "botanical": "Glycyrrhiza glabra",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/asl-us-soos"
  },
  {
   "id": "aamla",
   "name": "Aamla",
   "group": "Unani Herbs",
   "botanical": "Emblica officinalis",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/aamla"
  },
  {
   "id": "aak",
   "name": "Aak",
   "group": "Unani Herbs",
   "botanical": "Calotropis procera",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/aak"
  },
  {
   "id": "asgand",
   "name": "Asgand",
   "group": "Unani Herbs",
   "botanical": "Withania somnifera",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/asgand"
  },
  {
   "id": "belgiri",
   "name": "Belgiri",
   "group": "Unani Herbs",
   "botanical": "Aegle marmelos",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/belgiri"
  },
  {
   "id": "baobarang",
   "name": "Baobarang",
   "group": "Unani Herbs",
   "botanical": "Embelia ribes",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/baobarang"
  },
  {
   "id": "balela",
   "name": "Balela",
   "group": "Unani Herbs",
   "botanical": "Terminalia bellirica",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/balela"
  },
  {
   "id": "badiyan",
   "name": "Badiyan",
   "group": "Unani Herbs",
   "botanical": "Foeniculum vulgare",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/badiyan"
  },
  {
   "id": "babchi-unani",
   "name": "Babchi (Unani)",
   "group": "Unani Herbs",
   "botanical": "Psoralea corylifolia",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/babchi-unani"
  },
  {
   "id": "chiraita-unani",
   "name": "Chiraita (Unani)",
   "group": "Unani Herbs",
   "botanical": "Swertia chirata",
-  "part": "Whole Plant"
+  "part": "Whole Plant",
+  "image": "/images/products/chiraita-unani"
  },
  {
   "id": "darchini",
   "name": "Darchini",
   "group": "Unani Herbs",
   "botanical": "Cinnamomum zeylanicum",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/darchini"
  },
  {
   "id": "gilo",
   "name": "Gilo",
   "group": "Unani Herbs",
   "botanical": "Tinospora cordifolia",
-  "part": "Stem"
+  "part": "Stem",
+  "image": "/images/products/gilo"
  },
  {
   "id": "heel-khurd",
   "name": "Heel Khurd",
   "group": "Unani Herbs",
   "botanical": "Elettaria cardamomum",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/heel-khurd"
  },
  {
   "id": "hilteet",
   "name": "Hilteet",
   "group": "Unani Herbs",
   "botanical": "Ferula foetida",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/hilteet"
  },
  {
   "id": "halela-zard",
   "name": "Halela Zard",
   "group": "Unani Herbs",
   "botanical": "Terminalia chebula",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/halela-zard"
  },
  {
   "id": "jauzbuwa",
   "name": "Jauzbuwa",
   "group": "Unani Herbs",
   "botanical": "Myristica fragrans",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/jauzbuwa"
  },
  {
   "id": "khiyar-shambar",
   "name": "Khiyar Shambar",
   "group": "Unani Herbs",
   "botanical": "Cassia fistula",
-  "part": "Pulp"
+  "part": "Pulp",
+  "image": "/images/products/khiyar-shambar"
  },
  {
   "id": "kishneez",
   "name": "Kishneez",
   "group": "Unani Herbs",
   "botanical": "Coriandrum sativum",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/kishneez"
  },
  {
   "id": "katan",
   "name": "Katan",
   "group": "Unani Herbs",
   "botanical": "Linum usitatissimum",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/katan"
  },
  {
   "id": "kamila",
   "name": "Kamila",
   "group": "Unani Herbs",
   "botanical": "Mallotus philippinensis",
-  "part": "Fruit Glands"
+  "part": "Fruit Glands",
+  "image": "/images/products/kamila"
  },
  {
   "id": "kalonji-unani",
   "name": "Kalonji (Unani)",
   "group": "Unani Herbs",
   "botanical": "Nigella sativa",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/kalonji-unani"
  },
  {
   "id": "kababchini-unani",
   "name": "Kababchini (Unani)",
   "group": "Unani Herbs",
   "botanical": "Piper cubeba",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/kababchini-unani"
  },
  {
   "id": "karanj-unani",
   "name": "Karanj (Unani)",
   "group": "Unani Herbs",
   "botanical": "Pongamia pinnata",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/karanj-unani"
  },
  {
   "id": "kulthi",
   "name": "Kulthi",
   "group": "Unani Herbs",
-  "botanical": "Vigna unguiculata",
-  "part": "Seed"
+  "botanical": "Macrotyloma uniflorum",
+  "part": "Seed",
+  "image": "/images/products/kulthi"
  },
  {
   "id": "muqil",
   "name": "Muqil",
   "group": "Unani Herbs",
   "botanical": "Commiphora wightii",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/muqil"
  },
  {
   "id": "mainphal",
   "name": "Mainphal",
   "group": "Unani Herbs",
   "botanical": "Xeromphis spinosa",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/mainphal"
  },
  {
   "id": "post-e-gular",
   "name": "Post-e-Gular",
   "group": "Unani Herbs",
   "botanical": "Ficus racemosa",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/post-e-gular"
  },
  {
   "id": "pambadana",
   "name": "Pambadana",
   "group": "Unani Herbs",
   "botanical": "Gossypium herbaceum",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/pambadana"
  },
  {
   "id": "qinnab",
   "name": "Qinnab",
   "group": "Unani Herbs",
   "botanical": "Cannabis sativa",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/qinnab"
  },
  {
   "id": "sibr",
   "name": "Sibr",
   "group": "Unani Herbs",
   "botanical": "Aloe barbadensis",
-  "part": "Juice / Leaf"
+  "part": "Juice / Leaf",
+  "image": "/images/products/sibr"
  },
  {
   "id": "sana",
   "name": "Sana",
   "group": "Unani Herbs",
   "botanical": "Cassia angustifolia",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/sana"
  },
  {
   "id": "sazaj",
   "name": "Sazaj",
   "group": "Unani Herbs",
   "botanical": "Cinnamomum tamala",
-  "part": "Leaf"
+  "part": "Leaf",
+  "image": "/images/products/sazaj"
  },
  {
   "id": "sumbul-ut-teeb",
   "name": "Sumbul-ut-Teeb",
   "group": "Unani Herbs",
   "botanical": "Nardostachys jatamansi",
-  "part": "Rhizome"
+  "part": "Rhizome",
+  "image": "/images/products/sumbul-ut-teeb"
  },
  {
   "id": "sheetraj",
   "name": "Sheetraj",
   "group": "Unani Herbs",
   "botanical": "Plumbago zeylanica",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/sheetraj"
  },
  {
   "id": "tagar-unani",
   "name": "Tagar (Unani)",
   "group": "Unani Herbs",
   "botanical": "Valeriana wallichii",
-  "part": "Root"
+  "part": "Root",
+  "image": "/images/products/tagar-unani"
  },
  {
   "id": "zeera-siyah",
   "name": "Zeera Siyah",
   "group": "Unani Herbs",
   "botanical": "Carum carvi",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/zeera-siyah"
  },
  {
   "id": "zard-chob",
   "name": "Zard Chob",
   "group": "Unani Herbs",
   "botanical": "Curcuma longa",
-  "part": "Rhizome"
+  "part": "Rhizome",
+  "image": "/images/products/zard-chob"
  },
  {
   "id": "zanjabeel",
   "name": "Zanjabeel",
   "group": "Unani Herbs",
   "botanical": "Zingiber officinale",
-  "part": "Rhizome"
+  "part": "Rhizome",
+  "image": "/images/products/zanjabeel"
  },
  {
   "id": "cardamom-small",
   "name": "Cardamom (Small)",
   "group": "Spices",
   "botanical": "Elettaria cardamomum",
-  "part": "Fruit / Seed"
+  "part": "Fruit / Seed",
+  "image": "/images/products/cardamom-small"
  },
  {
   "id": "cardamom-large",
   "name": "Cardamom (Large)",
   "group": "Spices",
   "botanical": "Amomum subulatum",
-  "part": "Fruit / Seed"
+  "part": "Fruit / Seed",
+  "image": "/images/products/cardamom-large"
  },
  {
   "id": "black-pepper",
   "name": "Black Pepper",
   "group": "Spices",
   "botanical": "Piper nigrum",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/black-pepper"
  },
  {
   "id": "ginger",
   "name": "Ginger",
   "group": "Spices",
   "botanical": "Zingiber officinale",
-  "part": "Rhizome"
+  "part": "Rhizome",
+  "image": "/images/products/ginger"
  },
  {
   "id": "turmeric",
   "name": "Turmeric",
   "group": "Spices",
   "botanical": "Curcuma longa",
-  "part": "Rhizome"
+  "part": "Rhizome",
+  "image": "/images/products/turmeric"
  },
  {
   "id": "coriander",
   "name": "Coriander",
   "group": "Spices",
   "botanical": "Coriandrum sativum",
-  "part": "Leaf / Seed"
+  "part": "Leaf / Seed",
+  "image": "/images/products/coriander"
  },
  {
   "id": "cumin",
   "name": "Cumin",
   "group": "Spices",
   "botanical": "Cuminum cyminum",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/cumin"
  },
  {
   "id": "fennel",
   "name": "Fennel",
   "group": "Spices",
   "botanical": "Foeniculum vulgare",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/fennel"
  },
  {
   "id": "fenugreek",
   "name": "Fenugreek",
   "group": "Spices",
   "botanical": "Trigonella foenum-graecum",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/fenugreek"
  },
  {
   "id": "celery",
   "name": "Celery",
   "group": "Spices",
   "botanical": "Apium graveolens",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/celery"
  },
  {
   "id": "aniseed",
   "name": "Aniseed",
   "group": "Spices",
   "botanical": "Pimpinella anisum",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/aniseed"
  },
  {
   "id": "caraway",
   "name": "Caraway",
   "group": "Spices",
   "botanical": "Carum carvi",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/caraway"
  },
  {
   "id": "dill",
   "name": "Dill",
   "group": "Spices",
   "botanical": "Anethum graveolens",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/dill"
  },
  {
   "id": "cinnamon",
   "name": "Cinnamon",
   "group": "Spices",
   "botanical": "Cinnamomum verum",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/cinnamon"
  },
  {
   "id": "cassia",
   "name": "Cassia",
   "group": "Spices",
   "botanical": "Cinnamomum aromaticum",
-  "part": "Bark"
+  "part": "Bark",
+  "image": "/images/products/cassia"
  },
  {
   "id": "garlic",
   "name": "Garlic",
   "group": "Spices",
   "botanical": "Allium sativum",
-  "part": "Bulb"
+  "part": "Bulb",
+  "image": "/images/products/garlic"
  },
  {
   "id": "tejpat",
   "name": "Tejpat",
   "group": "Spices",
   "botanical": "Cinnamomum tamala",
-  "part": "Bark / Leaf"
+  "part": "Bark / Leaf",
+  "image": "/images/products/tejpat"
  },
  {
   "id": "clove",
   "name": "Clove",
   "group": "Spices",
   "botanical": "Syzygium aromaticum",
-  "part": "Flower Bud"
+  "part": "Flower Bud",
+  "image": "/images/products/clove"
  },
  {
   "id": "asafoetida",
   "name": "Asafoetida",
   "group": "Spices",
   "botanical": "Ferula asafoetida",
-  "part": "Gum / Resin"
+  "part": "Gum / Resin",
+  "image": "/images/products/asafoetida"
  },
  {
   "id": "malabar-tamarind-cambodge",
   "name": "Malabar Tamarind (Cambodge)",
   "group": "Spices",
   "botanical": "Garcinia cambogia",
-  "part": "Fruit Rind"
+  "part": "Fruit Rind",
+  "image": "/images/products/malabar-tamarind-cambodge"
  },
  {
   "id": "nutmeg",
   "name": "Nutmeg",
   "group": "Spices",
   "botanical": "Myristica fragrans",
-  "part": "Seed"
+  "part": "Seed",
+  "image": "/images/products/nutmeg"
  },
  {
   "id": "tamarind",
   "name": "Tamarind",
   "group": "Spices",
   "botanical": "Tamarindus indica",
-  "part": "Fruit"
+  "part": "Fruit",
+  "image": "/images/products/tamarind"
  },
  {
   "id": "neem-oil",
   "name": "Neem Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/neem-oil"
  },
  {
   "id": "camphor-oil",
   "name": "Camphor Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/camphor-oil"
  },
  {
   "id": "bavchi-oil",
   "name": "Bavchi Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/bavchi-oil"
  },
  {
   "id": "olive-oil",
   "name": "Olive Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/olive-oil"
  },
  {
   "id": "eucalyptus-oil",
   "name": "Eucalyptus Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/eucalyptus-oil"
  },
  {
   "id": "wintergreen-oil",
   "name": "Wintergreen Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/wintergreen-oil"
  },
  {
   "id": "nutmeg-oil",
   "name": "Nutmeg Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/nutmeg-oil"
  },
  {
   "id": "fennel-oil",
   "name": "Fennel Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/fennel-oil"
  },
  {
   "id": "malkangni-oil",
   "name": "Malkangni Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/malkangni-oil"
  },
  {
   "id": "almond-oil",
   "name": "Almond Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/almond-oil"
  },
  {
   "id": "karanj-oil",
   "name": "Karanj Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/karanj-oil"
  },
  {
   "id": "cumin-oil",
   "name": "Cumin Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/cumin-oil"
  },
  {
   "id": "evening-primrose-oil",
   "name": "Evening Primrose Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/evening-primrose-oil"
  },
  {
   "id": "cedarwood-oil",
   "name": "Cedarwood Oil",
   "group": "Herbal Oils",
-  "part": "Oil"
+  "part": "Oil",
+  "image": "/images/products/cedarwood-oil"
  },
  {
   "id": "amalsar",
   "name": "Amalsar",
   "group": "Natural Minerals",
-  "english": "Sulphur"
+  "english": "Sulphur",
+  "image": "/images/products/amalsar"
  },
  {
   "id": "abhrak",
   "name": "Abhrak",
   "group": "Natural Minerals",
-  "english": "Mica"
+  "english": "Mica",
+  "image": "/images/products/abhrak"
  },
  {
   "id": "bidlavan",
   "name": "Bidlavan",
   "group": "Natural Minerals",
-  "english": "Ammonium Chloride"
+  "english": "Ammonium Chloride",
+  "image": "/images/products/bidlavan"
  },
  {
   "id": "fatakadi",
   "name": "Fatakadi",
   "group": "Natural Minerals",
-  "english": "Alum"
+  "english": "Alum",
+  "image": "/images/products/fatakadi"
  },
  {
   "id": "kapur",
   "name": "Kapur",
   "group": "Natural Minerals",
-  "english": "Camphor"
+  "english": "Camphor",
+  "image": "/images/products/kapur"
  },
  {
   "id": "kodi",
   "name": "Kodi",
-  "group": "Natural Minerals"
+  "group": "Natural Minerals",
+  "image": "/images/products/kodi"
  },
  {
   "id": "chhip",
   "name": "Chhip",
-  "group": "Natural Minerals"
+  "group": "Natural Minerals",
+  "image": "/images/products/chhip"
  },
  {
   "id": "hirabol-mineral",
   "name": "Hirabol (Mineral)",
   "group": "Natural Minerals",
-  "english": "Myrrh"
+  "english": "Myrrh",
+  "image": "/images/products/hirabol-mineral"
  },
  {
   "id": "hadtal",
   "name": "Hadtal",
   "group": "Natural Minerals",
-  "english": "Yellow Orpiment"
+  "english": "Yellow Orpiment",
+  "image": "/images/products/hadtal"
  },
  {
   "id": "hirakashi",
   "name": "Hirakashi",
   "group": "Natural Minerals",
-  "english": "Ferrous Sulphate"
+  "english": "Ferrous Sulphate",
+  "image": "/images/products/hirakashi"
  },
  {
   "id": "hingul",
   "name": "Hingul",
   "group": "Natural Minerals",
-  "english": "Cinnabar"
+  "english": "Cinnabar",
+  "image": "/images/products/hingul"
  },
  {
   "id": "javkhar",
   "name": "Javkhar",
   "group": "Natural Minerals",
-  "english": "Alkali"
+  "english": "Alkali",
+  "image": "/images/products/javkhar"
  },
  {
   "id": "lohakant",
   "name": "Lohakant",
   "group": "Natural Minerals",
-  "english": "Iron"
+  "english": "Iron",
+  "image": "/images/products/lohakant"
  },
  {
   "id": "shilajit-mineral",
   "name": "Shilajit (Mineral)",
   "group": "Natural Minerals",
-  "english": "Asphaltum"
+  "english": "Asphaltum",
+  "image": "/images/products/shilajit-mineral"
  },
  {
   "id": "morthuthu",
   "name": "Morthuthu",
   "group": "Natural Minerals",
-  "english": "Copper Sulphate"
+  "english": "Copper Sulphate",
+  "image": "/images/products/morthuthu"
  },
  {
   "id": "shankhjeeru",
   "name": "Shankhjeeru",
   "group": "Natural Minerals",
-  "english": "Talc"
+  "english": "Talc",
+  "image": "/images/products/shankhjeeru"
  },
  {
   "id": "multani-mitti",
   "name": "Multani Mitti",
   "group": "Natural Minerals",
-  "english": "Clay"
+  "english": "Clay",
+  "image": "/images/products/multani-mitti"
  },
  {
   "id": "ras-sindoor",
   "name": "Ras Sindoor",
   "group": "Natural Minerals",
-  "english": "Mercury–Sulphur Compound"
+  "english": "Mercury–Sulphur Compound",
+  "image": "/images/products/ras-sindoor"
  },
  {
   "id": "sindoor",
   "name": "Sindoor",
   "group": "Natural Minerals",
-  "english": "Red Lead"
+  "english": "Red Lead",
+  "image": "/images/products/sindoor"
  },
  {
   "id": "samudrafen",
   "name": "Samudrafen",
   "group": "Natural Minerals",
-  "english": "Cuttlefish Bone"
+  "english": "Cuttlefish Bone",
+  "image": "/images/products/samudrafen"
  },
  {
   "id": "sonageru",
   "name": "Sonageru",
   "group": "Natural Minerals",
-  "english": "Red Ochre"
+  "english": "Red Ochre",
+  "image": "/images/products/sonageru"
  },
  {
   "id": "rajan",
   "name": "Rajan",
   "group": "Natural Minerals",
-  "english": "Gum Rosin"
+  "english": "Gum Rosin",
+  "image": "/images/products/rajan"
  },
  {
   "id": "mandoor",
   "name": "Mandoor",
   "group": "Natural Minerals",
-  "english": "Ferric Oxide"
+  "english": "Ferric Oxide",
+  "image": "/images/products/mandoor"
  },
  {
   "id": "raal",
   "name": "Raal",
   "group": "Natural Minerals",
-  "botanical": "Shorea robusta"
+  "botanical": "Shorea robusta",
+  "image": "/images/products/raal"
  },
  {
   "id": "surokhar",
   "name": "Surokhar",
   "group": "Natural Minerals",
-  "english": "Sodium Bicarbonate"
+  "english": "Sodium Bicarbonate",
+  "image": "/images/products/surokhar"
  },
  {
   "id": "rupamakhi",
   "name": "Rupamakhi",
   "group": "Natural Minerals",
-  "english": "Iron Pyrite"
+  "english": "Iron Pyrite",
+  "image": "/images/products/rupamakhi"
  },
  {
   "id": "godanti",
   "name": "Godanti",
   "group": "Natural Minerals",
-  "english": "Calcium Sulphate"
+  "english": "Calcium Sulphate",
+  "image": "/images/products/godanti"
  },
  {
   "id": "sajikhar",
   "name": "Sajikhar",
   "group": "Natural Minerals",
-  "english": "Alkali"
+  "english": "Alkali",
+  "image": "/images/products/sajikhar"
  }
 ]

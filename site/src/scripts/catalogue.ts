@@ -1,4 +1,5 @@
 import type { Group, Product } from '../data/products/index';
+import { photoAlt } from './photo';
 import { filterProducts, type Query } from './filter';
 import { enquiryStore } from './enquiry-store';
 
@@ -34,6 +35,12 @@ export function initCatalogue(): void {
       if (v) n.textContent = v;
       else (f === 'botanical' ? n.parentElement! : n).remove();
     };
+    const img = el.querySelector<HTMLImageElement>('[data-f="img"]');
+    if (img && p.image) {
+      img.src = `${p.image}-480.webp`;
+      img.srcset = `${p.image}-480.webp 480w, ${p.image}-800.webp 800w`;
+      img.alt = photoAlt(p);
+    } else img?.remove();
     set('group', p.group); set('part', p.part); set('name', p.name); set('botanical', p.botanical); set('english', p.english);
     el.querySelector<HTMLElement>('[data-add]')!.dataset.name = p.name;
     return el;

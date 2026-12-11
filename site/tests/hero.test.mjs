@@ -17,13 +17,14 @@ test('7 category cards + 1 enquiry card', async () => {
   assert.equal(enq.length, 1);
   assert.equal(enq[0].getAttribute('href'), '/contact');
 });
-test('content images are swap-ready placeholders', async () => {
+test('stock images are marked as placeholders; client images are not', async () => {
   const imgs = [...(await loadHome()).querySelectorAll('main img')];
   assert.ok(imgs.length >= 8);
   for (const i of imgs) {
     assert.ok(i.getAttribute('alt')?.trim(), `alt on ${i.getAttribute('src')}`);
     assert.ok(i.getAttribute('width') && i.getAttribute('height'), `size on ${i.getAttribute('src')}`);
-    assert.equal(i.getAttribute('data-placeholder'), 'stock', `marker on ${i.getAttribute('src')}`);
+    const stock = i.getAttribute('src').startsWith('/images/stock/');
+    assert.equal(i.getAttribute('data-placeholder'), stock ? 'stock' : null, `marker on ${i.getAttribute('src')}`);
   }
 });
 test('hero image eager, the rest lazy', async () => {
