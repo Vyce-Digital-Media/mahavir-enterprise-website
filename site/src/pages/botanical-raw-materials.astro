@@ -81,7 +81,7 @@ const partList = parts(products);
       <a href="/contact" class="btn bg-ivory text-green-900 !py-2.5">Send your requirement <span class="arr" aria-hidden="true">→</span></a>
     </aside>
   </template>
-  <script type="application/json" id="products-data" set:html={JSON.stringify(products)} />
+  <script type="application/json" id="products-data" set:html={JSON.stringify(products).replace(/</g, '\\u003c')} />
 </Base>
 
 <style>

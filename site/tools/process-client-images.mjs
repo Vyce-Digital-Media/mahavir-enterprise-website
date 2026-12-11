@@ -11,7 +11,7 @@
 // public/images/products/<id>-480.webp and -800.webp, and the product gets an `image` field.
 //
 // Section images: the known file names in SECTIONS below. The bottom-right corner is
-// cropped (the generator's sparkle mark sits there) and they are written as -sm and -lg.
+// cropped on the right (the generator's sparkle mark sits near the bottom-right corner) and they are written as -sm and -lg.
 //
 // Prints every product without a photo and every photo without a product. Safe to re-run.
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
@@ -81,9 +81,10 @@ for (const f of files) {
       if (width === height) { console.log(`skipped  ${name} (square spare, not used)`); continue; }
       out = 'debittered-phytochemicals';
     }
-    // Trim the bottom-right corner mark on generated PNGs; the photo (jpeg) has none.
-    const trim = /\.png$/i.test(name) ? 0.06 : 0;
-    const w = Math.round(width * (1 - trim)), h = Math.round(height * (1 - trim));
+    // The generated PNGs carry a sparkle mark about 100 to 145 px in from the bottom-right
+    // corner (at 1344 px wide). Cropping 12% off the right side removes it at full height.
+    const trim = /\.png$/i.test(name) ? 0.12 : 0;
+    const w = Math.round(width * (1 - trim)), h = height;
     // Two sizes per image: -sm (640 wide) and -lg (up to 1200 wide).
     for (const [suffix, tw] of [['sm', 640], ['lg', Math.min(1200, w)]]) {
       await sharp(f).extract({ left: 0, top: 0, width: w, height: h }).resize({ width: tw })

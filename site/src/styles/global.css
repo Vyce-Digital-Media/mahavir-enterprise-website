@@ -131,3 +131,6 @@ html:not(.js) .js-only { display: none !important; }
 
 /* Keep anchored sections clear of the fixed header. */
 section[id], [id="enquiry-form"] { scroll-margin-top: 88px; }
+
+/* Without JS the enquiry list can't work: hide its buttons rather than show dead ones. */
+html:not(.js) .pc-add { display: none; }

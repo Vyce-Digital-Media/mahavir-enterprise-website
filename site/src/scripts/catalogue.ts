@@ -80,7 +80,14 @@ export function initCatalogue(): void {
     q.group = (c.dataset.groupChip as Group | 'All') || 'All';
     apply();
   }));
-  more?.addEventListener('click', () => { shown += PAGE; render(); });
+  more?.addEventListener('click', () => {
+    const first = Math.min(shown, results.length);
+    shown += PAGE;
+    render();
+    // Keep keyboard users in place: move focus to the first newly shown product.
+    const next = grid!.querySelectorAll<HTMLElement>('[data-product]')[first];
+    if (next) { next.tabIndex = -1; next.focus({ preventScroll: false }); }
+  });
   grid.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-add]');
     if (!b) return;

@@ -38,7 +38,7 @@ export function initMotion(): void {
       inView.forEach((el, i) => animateIn(el, i * step, false));
     };
     const reveals = gsap.utils.toArray<HTMLElement>('[data-reveal], [data-wipe], [data-split]');
-    const sweep = () => show(reveals.filter((el) => el.getBoundingClientRect().top < window.innerHeight * 0.95));
+    const sweep = () => show(reveals.filter((el) => el.getBoundingClientRect().top < window.innerHeight));
     ScrollTrigger.batch(reveals, { start: 'top 88%', onEnter: show, onEnterBack: show });
     sweep();
     requestAnimationFrame(sweep);
