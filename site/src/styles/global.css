@@ -110,3 +110,24 @@ html:not(.js) .js-only { display: none !important; }
   html.js:not(.motion-off) [data-wipe] { clip-path: inset(100% 0 0 0); }
   html.js:not(.motion-off) [data-split] .wi { transform: translateY(110%); }
 }
+
+/* Falling leaves (home hero). Built by scripts/leaves.ts; nothing renders without JS or with reduced motion. */
+.leaves { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
+.leaf { position: absolute; top: -40px; left: var(--x); width: var(--size); height: var(--size); opacity: var(--alpha); animation: leaf-fall var(--dur) linear var(--delay) infinite; will-change: transform, opacity; }
+.leaf svg { display: block; width: 100%; height: 100%; animation: leaf-sway var(--sway-dur) ease-in-out var(--delay) infinite alternate; }
+.leaf .rib { fill: none; stroke: rgb(250 247 240 / .55); stroke-width: 1; stroke-linecap: round; }
+.leaves.is-paused .leaf, .leaves.is-paused .leaf svg { animation-play-state: paused; }
+@keyframes leaf-fall {
+  0% { transform: translate3d(0, 0, 0); opacity: 0; }
+  10% { opacity: var(--alpha); }
+  85% { opacity: var(--alpha); }
+  100% { transform: translate3d(0, var(--fall, 100vh), 0); opacity: 0; }
+}
+@keyframes leaf-sway {
+  0% { transform: translateX(calc(var(--sway) * -1)) rotate(calc(var(--spin) * -.5)); }
+  100% { transform: translateX(var(--sway)) rotate(calc(var(--spin) * .5)); }
+}
+@media (prefers-reduced-motion: reduce) { .leaves { display: none; } }
+
+/* Keep anchored sections clear of the fixed header. */
+section[id], [id="enquiry-form"] { scroll-margin-top: 88px; }

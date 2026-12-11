@@ -3,6 +3,7 @@ import { hero } from '../data/home';
 ---
 <section id="hero" class="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
   <div aria-hidden="true" class="hero-orb"></div>
+  <div aria-hidden="true" class="leaves" data-leaves></div>
   <div class="container-x grid items-center gap-14 lg:grid-cols-12">
     <div class="lg:col-span-6 relative z-10">
       <p class="eyebrow" data-reveal>{hero.eyebrow}</p>
@@ -32,6 +33,13 @@ import { hero } from '../data/home';
     </div>
   </div>
 </section>
+
+<script>
+  import { initLeaves } from '../scripts/leaves';
+  // Start after the page has loaded so the leaves never compete with the hero image.
+  if (document.readyState === 'complete') initLeaves();
+  else window.addEventListener('load', () => initLeaves(), { once: true });
+</script>
 
 <style>
   .hero-orb { position:absolute; right:-18vw; top:-10vw; width:60vw; height:60vw; border-radius:50%; background: radial-gradient(circle, color-mix(in srgb, var(--green-700) 14%, transparent), transparent 65%); pointer-events:none; }

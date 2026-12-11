@@ -34,6 +34,9 @@ export function initContactForm(): void {
 
   if (new URLSearchParams(location.search).get('sent') === '1' && success) { form.hidden = true; success.hidden = false; }
 
+  // Links from category pages: /contact?interest=Health%20Formulations&type=Custom%20formulation
+  prefill(form, new URLSearchParams(location.search));
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!form.reportValidity()) return;
@@ -63,4 +66,19 @@ export function initContactForm(): void {
       if (submit) { submit.disabled = false; submit.textContent = submit.dataset.label || 'Send enquiry'; }
     }
   });
+}
+
+/** Prefills the form from a category page link. Only known enquiry types are selected. */
+export function prefill(form: HTMLFormElement, params: URLSearchParams): void {
+  const interest = (params.get('interest') || '').trim().slice(0, 120);
+  const type = params.get('type');
+  const field = (n: string) => form.elements.namedItem(n) as HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement | null;
+  if (interest) {
+    const hidden = field('interest');
+    if (hidden) hidden.value = interest;
+    const msg = field('message');
+    if (msg && !msg.value) msg.value = `I'm interested in ${interest}. `;
+  }
+  const sel = field('enquiry_type') as HTMLSelectElement | null;
+  if (type && sel && [...sel.options].some((o) => o.value === type)) sel.value = type;
 }
