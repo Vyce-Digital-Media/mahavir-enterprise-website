@@ -7,7 +7,7 @@ const m = imgAttrs(why.image);
   <div class="container-x grid gap-16 lg:grid-cols-12 lg:gap-20">
     <div class="lg:col-span-5">
       <div class="why-frame lg:sticky lg:top-28" data-reveal>
-        <img src={m.src} srcset={m.srcset} sizes="(min-width: 1024px) 40vw, 92vw" alt={why.alt} width="1200" height="1400" loading="lazy" decoding="async" data-placeholder={m.srcset ? undefined : 'stock'} data-wipe data-parallax class="h-full w-full object-cover scale-110" />
+        <img src={m.src} srcset={m.srcset} sizes="(min-width: 1024px) 40vw, 92vw" alt={why.alt} width="1200" height="1400" loading="lazy" decoding="async" data-placeholder={m.srcset ? undefined : 'stock'} data-wipe data-parallax class="h-full w-full object-cover scale-105" />
         <div class="why-tag"><span class="font-display text-5xl leading-none">~200 km</span><span class="text-xs mt-1 opacity-80">of wild forest around our collection centre</span></div>
       </div>
     </div>
@@ -31,7 +31,7 @@ const m = imgAttrs(why.image);
 </section>
 
 <style>
-  .why-frame { position:relative; aspect-ratio: 6/7; border-radius: 28px; overflow:hidden; }
+  .why-frame { position:relative; aspect-ratio: 3/4; border-radius: 28px; overflow:hidden; }
   .why-tag { position:absolute; left:1.25rem; right:1.25rem; bottom:1.25rem; display:flex; flex-direction:column; padding:1.25rem 1.4rem; border-radius:18px; color: var(--ivory); background: rgb(30 68 17 / .55); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
   .feature { display:grid; grid-template-columns: 2.5rem 1fr; gap:.25rem 1rem; padding:1.4rem 0; border-bottom:1px solid rgb(31 42 28 / .12); }
   .feature p { grid-column: 2; }

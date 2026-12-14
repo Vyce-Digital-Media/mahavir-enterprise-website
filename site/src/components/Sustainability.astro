@@ -1,5 +1,6 @@
 ---
 import { sustainability } from '../data/home';
+import { imgAttrs } from '../scripts/photo';
 const blocks = [
   { ...sustainability.planet, tone: 'dark' },
   { ...sustainability.people, tone: 'light' },
@@ -11,8 +12,8 @@ const blocks = [
     <div class="grid gap-5 lg:grid-cols-2">
       {blocks.map((b) => (
         <article data-lift class={`sus ${b.tone === 'dark' ? 'sus--dark' : 'sus--light'}`} data-reveal>
-          <div class="sus-media"><img src={b.image} alt={b.alt} width="1200" height="900" loading="lazy" decoding="async" data-placeholder="stock" data-wipe class="h-full w-full object-cover transition-transform duration-[1.4s] ease-out" /></div>
-          <div class="p-8 md:p-10">
+          <div class="sus-media">{(() => { const m = imgAttrs(b.image); return <img src={m.src} srcset={m.srcset} sizes="(min-width: 1024px) 22vw, (min-width: 640px) 40vw, 92vw" alt={b.alt} width="1200" height="1600" loading="lazy" decoding="async" data-placeholder={m.srcset ? undefined : 'stock'} data-wipe class="h-full w-full object-cover transition-transform duration-[1.4s] ease-out" />; })()}</div>
+          <div class="sus-body p-8 md:p-10">
             <p class="eyebrow">{b.eyebrow}</p>
             <h3 class="mt-3 font-display text-[clamp(1.8rem,3vw,2.4rem)] leading-tight">{b.title}</h3>
             <p class="mt-4 max-w-md leading-relaxed opacity-80">{b.text}</p>
@@ -24,7 +25,13 @@ const blocks = [
 </section>
 <style>
   .sus { border-radius: 28px; overflow:hidden; display:flex; flex-direction:column; }
-  .sus-media { aspect-ratio: 16/9; overflow:hidden; }
+  /* Portrait photos: stacked on phones, photo beside the text from tablet up. */
+  .sus-media { aspect-ratio: 4/5; overflow:hidden; }
+  @media (min-width: 640px) {
+    .sus { flex-direction: row; }
+    .sus-media { flex: 0 0 44%; aspect-ratio: 3/4; }
+    .sus-body { display:flex; flex-direction:column; justify-content:center; }
+  }
   .sus:hover img { transform: scale(1.05); }
   .sus--dark { background: var(--green-900); color: var(--ivory); }
   .sus--dark .eyebrow { color: #BFD3A6; }

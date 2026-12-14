@@ -21,11 +21,11 @@ const m = imgAttrs(rnd.image);
     </div>
     <div class="lg:col-span-6 order-1 lg:order-2">
       <div class="rnd-frame" data-reveal>
-        <img src={m.src} srcset={m.srcset} sizes="(min-width: 1024px) 48vw, 92vw" alt={rnd.alt} width="1200" height="1000" loading="lazy" decoding="async" data-placeholder={m.srcset ? undefined : 'stock'} data-wipe data-parallax class="client-img h-full w-full object-cover scale-110" />
+        <img src={m.src} srcset={m.srcset} sizes="(min-width: 1024px) 48vw, 92vw" alt={rnd.alt} width="1200" height="1500" loading="lazy" decoding="async" data-placeholder={m.srcset ? undefined : 'stock'} data-wipe data-parallax class="h-full w-full object-cover scale-105" />
       </div>
     </div>
   </div>
 </section>
 <style>
-  .rnd-frame { aspect-ratio: 6/5; border-radius: 28px 28px 28px 180px; overflow:hidden; }
+  .rnd-frame { aspect-ratio: 4/5; max-height: 82vh; margin-inline: auto; border-radius: 28px 28px 28px 180px; overflow:hidden; }
 </style>

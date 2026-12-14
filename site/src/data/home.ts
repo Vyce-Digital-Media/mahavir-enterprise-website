@@ -34,8 +34,8 @@ export const hero = {
   title: 'A Complete House of Botanical Herbs',
   intro:
     'From the source of the herb to the hands of the customer, Mahavir Enterprise brings decades of experience in sourcing, identifying and supplying botanical herbs across India.',
-  image: '/images/stock/stock-hero-1.jpg',
-  alt: 'Fresh medicinal herbs and dried botanicals arranged on a table',
+  image: '/images/sections/hero-collage',
+  alt: 'Arch-shaped collage of botanicals: pomegranate, ashwagandha root, turmeric, hibiscus, fenugreek, arjuna bark, ginger, amla and moringa',
   note: 'Free to enquire · Detailed specifications shared on request',
 };
 
@@ -90,15 +90,15 @@ export const sustainability = {
     eyebrow: 'Responsible Operations',
     title: 'Respecting the forest that sustains us',
     text: 'Collecting in the right season and moving towards Good Agricultural Practices helps protect the regions our herbs come from.',
-    image: '/images/stock/stock-sus-1.jpg',
-    alt: 'Hands gently harvesting leaves from a plant',
+    image: '/images/sections/forest-path',
+    alt: 'A path through a lush medicinal food forest with a wooden sign',
   },
   people: {
     eyebrow: 'People & Workplace',
     title: 'The people behind every herb',
     text: 'From forest collectors to our warehouse teams, we value safe working practices and long-term relationships with the people we work with.',
-    image: '/images/stock/stock-sus-2.jpg',
-    alt: 'Workers sorting dried herbs',
+    image: '/images/sections/people-harvest',
+    alt: 'Collectors harvesting herbs on a forest slope',
   },
 };
 
@@ -107,8 +107,8 @@ export const rnd = {
   title: 'From ingredient to formulation',
   text: 'We support customers with custom formulation, sampling and documentation. You get the right botanical for your application, along with the technical information to use it well.',
   points: ['Custom formulation', 'Sampling before scale', 'Technical documentation', 'Specification matching'],
-  image: '/images/sections/rnd-technical-support',
-  alt: 'Researcher testing a green botanical extract in a laboratory',
+  image: '/images/sections/rnd-lab',
+  alt: 'Researcher weighing botanical samples in the Mahavir R&D laboratory',
 };
 
 export const industries = ['Ayurveda', 'Unani', 'Nutraceuticals', 'Pharmaceuticals', 'Food & Beverage', 'Cosmetics & Personal Care'];

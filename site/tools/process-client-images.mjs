@@ -10,8 +10,9 @@
 // Natural_Mineral). Each is matched to a product in raw-materials.json by name, written to
 // public/images/products/<id>-480.webp and -800.webp, and the product gets an `image` field.
 //
-// Section images: the known file names in SECTIONS below. The bottom-right corner is
-// cropped on the right (the generator's sparkle mark sits near the bottom-right corner) and they are written as -sm and -lg.
+// Section images: the known file names in SECTIONS below, written as -sm and -lg at full width.
+// Run tools/remove-sparkle.py on the section PNGs first: it paints out the generator's
+// sparkle mark, so nothing is cropped (a right-side crop cut off the products).
 //
 // Prints every product without a photo and every photo without a product. Safe to re-run.
 import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
@@ -41,7 +42,12 @@ const SECTIONS = {
   'co2-extracts-oleoresins.png': 'co2-extracts-oleoresins',
   'rnd-custom-formulations.png': 'rnd-card',
   'rnd-custom-formulation-technical-support.png': 'rnd-technical-support',
-  'forest-area.jpeg': 'forest-area',
+  // 14 Dec round: misty forest (replaces forest-area.jpeg), hero collage, sustainability and R&D photos.
+  'download 6.jpg': 'forest-area',
+  'Mahavir_Herb_Collage_Arch.jpeg': 'hero-collage',
+  'Medicinal_Food_Forest_With_Sign_Graded 1.jpg': 'forest-path',
+  'PHOTO-2026-12-14-15-28-37.jpg': 'people-harvest',
+  'Mahavir_Botanical_RnD_Lab_Realistic_B.jpg': 'rnd-lab',
 };
 // Two different debittered images share a file name: the wide one is used, the square spare is skipped.
 const DEBITTERED = 'debittered-phytochemicals.png';
@@ -81,10 +87,7 @@ for (const f of files) {
       if (width === height) { console.log(`skipped  ${name} (square spare, not used)`); continue; }
       out = 'debittered-phytochemicals';
     }
-    // The generated PNGs carry a sparkle mark about 100 to 145 px in from the bottom-right
-    // corner (at 1344 px wide). Cropping 12% off the right side removes it at full height.
-    const trim = /\.png$/i.test(name) ? 0.12 : 0;
-    const w = Math.round(width * (1 - trim)), h = height;
+    const w = width, h = height;
     // Two sizes per image: -sm (640 wide) and -lg (up to 1200 wide).
     for (const [suffix, tw] of [['sm', 640], ['lg', Math.min(1200, w)]]) {
       await sharp(f).extract({ left: 0, top: 0, width: w, height: h }).resize({ width: tw })
