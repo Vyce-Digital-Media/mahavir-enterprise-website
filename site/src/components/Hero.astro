@@ -1,5 +1,7 @@
 ---
 import { hero } from '../data/home';
+import { imgAttrs } from '../scripts/photo';
+const m = imgAttrs(hero.image);
 ---
 <section id="hero" class="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
   <div aria-hidden="true" class="hero-orb"></div>
@@ -23,8 +25,8 @@ import { hero } from '../data/home';
       </dl>
     </div>
     <div class="lg:col-span-6 relative">
-      <div class="hero-frame" data-reveal>
-        <img src={hero.image} alt={hero.alt} width="1200" height="1500" loading="eager" fetchpriority="high" data-placeholder="stock" data-wipe data-parallax class="h-full w-full object-cover scale-110" />
+      <div class="hero-frame" data-reveal data-parallax>
+        <img src={m.src} srcset={m.srcset} sizes="(min-width: 1024px) 46vw, 92vw" alt={hero.alt} width="2065" height="2576" loading="eager" fetchpriority="high" data-placeholder={m.srcset ? undefined : 'stock'} data-wipe class="h-full w-full object-contain" />
       </div>
       <div class="hero-badge" data-reveal>
         <span class="badge-leaf" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l7-7"/></svg></span>
@@ -43,9 +45,10 @@ import { hero } from '../data/home';
 
 <style>
   .hero-orb { position:absolute; right:-18vw; top:-10vw; width:60vw; height:60vw; border-radius:50%; background: radial-gradient(circle, color-mix(in srgb, var(--green-700) 14%, transparent), transparent 65%); pointer-events:none; }
-  .hero-frame { position:relative; aspect-ratio: 4/5; max-height: 78vh; margin-left:auto; border-radius: 999px 999px 28px 28px; overflow:hidden; box-shadow: 0 40px 80px -40px rgb(30 68 17 / .45); }
+  /* The collage brings its own arch: show it whole (no crop) and clip to its arch so its off-white ground never shows. */
+  .hero-frame { position:relative; aspect-ratio: 2065/2576; width: min(100%, calc(80vh * 2065 / 2576)); margin-left:auto; clip-path: inset(0.5% 1.2% 0.6% 1.2% round 50% 50% 2% 2% / 39.6% 39.6% 1.6% 1.6%); }
   .badge-leaf { display:grid; place-items:center; width:2.5rem; height:2.5rem; border-radius:50%; background: var(--cream); color: var(--green-900); flex:none; }
   .hero-badge { position:absolute; left:-1rem; bottom:2.5rem; display:flex; align-items:center; gap:.9rem; padding:1rem 1.25rem; background: var(--ivory); border-radius: 18px; box-shadow: 0 20px 40px -20px rgb(31 42 28 / .35); }
-  @media (max-width: 1023px) { .hero-frame { max-height: none; } .badge-leaf { display:grid; place-items:center; width:2.5rem; height:2.5rem; border-radius:50%; background: var(--cream); color: var(--green-900); flex:none; }
+  @media (max-width: 1023px) { .hero-frame { width: 100%; } .badge-leaf { display:grid; place-items:center; width:2.5rem; height:2.5rem; border-radius:50%; background: var(--cream); color: var(--green-900); flex:none; }
   .hero-badge { left: .75rem; } }
 </style>

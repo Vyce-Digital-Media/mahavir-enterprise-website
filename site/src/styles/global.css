@@ -59,7 +59,8 @@ html:not(.js) .js-only { display: none !important; }
 .product-card:hover .pc-media img { transform: scale(1.05); }
 .pc-spacer { flex: 1 0 1.4rem; }
 /* Client section images are wide with the subject on the right: keep it in frame when cropped. */
-.client-img { object-position: 72% 50%; }
+/* Client section images keep their subject on the right: anchor there so a narrower frame trims the empty left side, never the products. */
+.client-img { object-position: 100% 50%; transform-origin: 100% 50%; }
 .pc-part { padding: .2rem .55rem; border-radius: 999px; background: var(--cream); letter-spacing: .08em; text-transform: none; font-size: .72rem; }
 .pc-add { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1rem; border-radius: 999px; font-size: .82rem; font-weight: 500; border: 1px solid rgb(31 42 28 / .18); transition: background .3s, color .3s, border-color .3s; }
 .pc-add:hover { border-color: var(--green-900); color: var(--green-900); }
