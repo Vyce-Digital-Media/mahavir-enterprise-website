@@ -18,3 +18,9 @@ DirectoryIndex index.html
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml text/plain
 </IfModule>
+
+# Send the old site's pages (still in search results) to the new ones
+<IfModule mod_alias.c>
+  RedirectMatch 301 ^/(home|index)\.html?$ /
+  RedirectMatch 301 ^/(herbsimported|herbsindia|herbsunani|naturalminerals|spices)\.html?$ /botanical-raw-materials/
+</IfModule>
