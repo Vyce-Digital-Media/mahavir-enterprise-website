@@ -21,6 +21,7 @@ DirectoryIndex index.html
 
 # Send the old site's pages (still in search results) to the new ones
 <IfModule mod_alias.c>
-  RedirectMatch 301 ^/(home|index)\.html?$ /
+  # Never match index.html here: Apache serves / through it, so / would redirect to itself
+  RedirectMatch 301 ^/(home\.html?|index\.htm)$ /
   RedirectMatch 301 ^/(herbsimported|herbsindia|herbsunani|naturalminerals|spices)\.html?$ /botanical-raw-materials/
 </IfModule>
